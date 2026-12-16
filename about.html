@@ -115,7 +115,22 @@
             padding: 28px 24px;
             display: flex;
             flex-direction: column;
-            gap: 10px;
+            gap: 12px;
+        }
+        .partner-logo-box {
+            height: 88px;
+            background: #000;
+            border: 1px solid var(--border);
+            padding: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .partner-logo-box img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+            display: block;
         }
         .partner-title {
             font-family: var(--display);
@@ -226,14 +241,20 @@
 
             <div class="partners-grid">
                 <div class="partner-card">
+                    <div class="partner-logo-box">
+                        <img src="/assets/knighthawk-logo.jpg" alt="KnightHawk Studios logo" loading="lazy">
+                    </div>
                     <span class="eyebrow">Narrative Film</span>
                     <h3 class="partner-title">KnightHawk Studios</h3>
                     <p class="partner-copy">Creative partner behind <em>The Brute</em>, <em>Date Night</em>, <em>The Mimic</em>, and <em>The Rustle</em>—currently co-producing a new untitled short film together.</p>
                 </div>
                 <div class="partner-card">
+                    <div class="partner-logo-box">
+                        <img src="/assets/steinmetz-logo.jpg" alt="Steinmetz Pictures logo" loading="lazy">
+                    </div>
                     <span class="eyebrow">Documentary</span>
                     <h3 class="partner-title">Steinmetz Pictures</h3>
-                    <p class="partner-copy">Co-producing an upcoming documentary examining the grit and grassroots culture of independent professional wrestling.</p>
+                    <p class="partner-copy">Co-producing <em>The Drive</em> (June 2027), an independent professional wrestling documentary directed by Za'Kei Allen &amp; Jeremy Hollenbeck.</p>
                 </div>
                 <div class="partner-card">
                     <span class="eyebrow">True Crime Audio</span>
