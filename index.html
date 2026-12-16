@@ -27,7 +27,7 @@
     <meta name="twitter:description" content="Narrative film, documentary co-productions, true crime podcasts, and audio dramas.">
     <meta name="twitter:image" content="https://theimmortalvault.com/CulburnPoster.png">
     <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Share+Tech+Mono&family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/assets/styles.css?v=20261216g">
+    <link rel="stylesheet" href="/assets/styles.css?v=20261216h">
 </head>
 <body>
 
@@ -61,7 +61,7 @@
         <div class="hero-orb" aria-hidden="true"></div>
         <div class="wrap">
             <div class="hero-layout">
-                <div>
+                <div class="hero-copy">
                     <p class="eyebrow">Independent Production House</p>
                     <h1 class="hero-title">The <em>Immortal</em><br>Vault</h1>
                     <p class="hero-desc">
@@ -82,40 +82,44 @@
                         <li>
                             <a href="/slate#true-crime-podcast">
                                 <span class="hs-num">01</span>
-                                <span>
+                                <span class="hs-info">
                                     <span class="hs-name">The Crime Queen</span>
-                                    <span class="hs-meta">Featuring Aimee Gauley &bull; True Crime Podcast</span>
+                                    <span class="hs-meta">Featuring Aimee Gauley &bull; True Crime</span>
                                 </span>
+                                <span class="hs-badge wip">Podcast WIP</span>
                                 <span class="hs-arrow">&rarr;</span>
                             </a>
                         </li>
                         <li>
                             <a href="/slate#knighthawk-short">
                                 <span class="hs-num">02</span>
-                                <span>
+                                <span class="hs-info">
                                     <span class="hs-name">Untitled Short Film</span>
                                     <span class="hs-meta">Co-Prod. w/ KnightHawk Studios</span>
                                 </span>
+                                <span class="hs-badge wip">Short WIP</span>
                                 <span class="hs-arrow">&rarr;</span>
                             </a>
                         </li>
                         <li>
                             <a href="/slate#wrestling-doc">
                                 <span class="hs-num">03</span>
-                                <span>
+                                <span class="hs-info">
                                     <span class="hs-name">The Drive</span>
-                                    <span class="hs-meta">Co-Prod. w/ Steinmetz Pictures &bull; June 2027</span>
+                                    <span class="hs-meta">Co-Prod. w/ Steinmetz Pictures</span>
                                 </span>
+                                <span class="hs-badge wip">June 2027</span>
                                 <span class="hs-arrow">&rarr;</span>
                             </a>
                         </li>
                         <li>
                             <a href="/slate#culburn">
                                 <span class="hs-num">04</span>
-                                <span>
+                                <span class="hs-info">
                                     <span class="hs-name">Culburn</span>
-                                    <span class="hs-meta">Horror Audio Drama &bull; Original Series</span>
+                                    <span class="hs-meta">Original Horror Audio Series</span>
                                 </span>
+                                <span class="hs-badge wip">Audio WIP</span>
                                 <span class="hs-arrow">&rarr;</span>
                             </a>
                         </li>
@@ -347,12 +351,13 @@
                 <a href="/dispatch" class="btn">All Dispatches &rarr;</a>
             </div>
 
-            <div class="dispatch-grid" id="dispatch-grid">
-                <div class="dispatch-card">
-                    <div class="dispatch-card-date">Loading…</div>
-                    <div class="dispatch-card-title">Fetching Latest Dispatches</div>
-                    <div class="dispatch-card-excerpt">Connecting to the Creature Feature Lab archive.</div>
-                </div>
+            <div class="dispatch-grid" id="dispatch-grid" aria-live="polite">
+                <a href="/dispatch" class="dispatch-card">
+                    <div class="dispatch-card-date">Creature Feature Lab</div>
+                    <h3 class="dispatch-card-title">Loading Latest Dispatches</h3>
+                    <p class="dispatch-card-excerpt">Fetching recent production notes and updates—or jump straight into the full Creature Feature Lab journal if dispatches are unavailable.</p>
+                    <div class="dispatch-card-read">Browse Dispatches &rarr;</div>
+                </a>
             </div>
         </div>
     </section>
