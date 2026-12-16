@@ -532,8 +532,8 @@ a { color: inherit; }
 .wip-card {
     background: var(--bg-elevated);
     border: 1px solid var(--border);
-    display: grid;
-    grid-template-columns: 210px 1fr;
+    display: flex;
+    flex-direction: column;
     overflow: hidden;
     text-decoration: none;
     position: relative;
@@ -562,31 +562,48 @@ a { color: inherit; }
 
 .wip-visual {
     position: relative;
-    min-height: 290px;
-    background: #09090c;
-    border-right: 1px solid var(--border);
+    height: 310px;
+    width: 100%;
+    background: #000;
+    border-bottom: 1px solid var(--border);
     overflow: hidden;
     display: flex;
     align-items: center;
     justify-content: center;
+    padding: 18px;
+}
+
+.wip-visual .poster-blur {
+    position: absolute;
+    inset: -16px;
+    background-size: cover;
+    background-position: center;
+    filter: blur(22px) brightness(0.28) saturate(1.2);
+    transform: scale(1.15);
+    pointer-events: none;
+    z-index: 1;
 }
 
 .wip-visual img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
+    position: relative;
+    z-index: 2;
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
+    height: auto;
+    object-fit: contain;
     display: block;
     transition: transform 0.45s ease;
 }
 
 .wip-card:hover .wip-visual img {
-    transform: scale(1.04);
+    transform: scale(1.03);
 }
 
 .wip-visual.logo-frame,
 .dossier-visual.logo-frame {
     background: #000;
-    padding: 20px;
+    padding: 24px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -595,8 +612,10 @@ a { color: inherit; }
 .wip-visual.logo-frame img,
 .dossier-visual.logo-frame img {
     object-fit: contain;
-    width: 100%;
-    height: 100%;
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
+    height: auto;
 }
 
 .wip-visual.poster-contain,
@@ -610,15 +629,17 @@ a { color: inherit; }
 .wip-visual.poster-contain img,
 .dossier-visual.poster-contain img {
     object-fit: contain;
-    width: 100%;
-    height: 100%;
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
+    height: auto;
 }
 
 .partner-badge-row {
     display: flex;
     align-items: center;
     gap: 12px;
-    padding: 12px 14px;
+    padding: 10px 14px;
     background: #000;
     border: 1px solid var(--border);
     width: fit-content;
@@ -626,7 +647,8 @@ a { color: inherit; }
 
 .partner-badge-row img {
     height: 44px;
-    width: auto;
+    width: 44px;
+    flex-shrink: 0;
     display: block;
     object-fit: contain;
 }
@@ -984,23 +1006,29 @@ a { color: inherit; }
     background: var(--bg-elevated);
     border: 1px solid var(--border);
     display: grid;
-    grid-template-columns: 300px 1fr;
+    grid-template-columns: 320px 1fr;
     overflow: hidden;
     scroll-margin-top: 100px;
 }
 
 .dossier-visual {
-    background: #08080b;
+    background: #040706;
     border-right: 1px solid var(--border);
-    min-height: 380px;
+    padding: 24px;
+    min-height: 360px;
     position: relative;
     overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .dossier-visual img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
+    max-width: 100%;
+    max-height: 440px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
     display: block;
 }
 
@@ -1270,10 +1298,10 @@ a { color: inherit; }
     .hamburger { display: flex; }
     .studio-hero { min-height: auto; }
     .hero-orb { width: 220px; height: 220px; right: -40px; top: 24%; opacity: 0.65; }
-    .wip-card { grid-template-columns: 1fr; }
-    .wip-visual { min-height: 210px; border-right: none; border-bottom: 1px solid var(--border); }
+    .wip-visual { height: 260px; }
     .dossier-card { grid-template-columns: 1fr; }
-    .dossier-visual { min-height: 250px; border-right: none; border-bottom: 1px solid var(--border); }
+    .dossier-visual { min-height: 240px; border-right: none; border-bottom: 1px solid var(--border); }
+    .dossier-visual img { max-height: 360px; }
     .dossier-specs { grid-template-columns: 1fr; }
     .cards-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
     .pillars-grid { grid-template-columns: 1fr; }
