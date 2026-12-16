@@ -618,6 +618,39 @@
 
         // Comprehensive Vault Database
         const VAULT_ITEMS = {
+            // ── Short Films ──
+            'film-short-cursed-ring': {
+                title: 'Cursed Ring',
+                eyebrow: '// Short Film — The Immortal Vault',
+                genre: 'Horror',
+                status: 'In Vault Archive',
+                type: 'Original Short Film',
+                poster: '',
+                backLink: '/archive?tab=shorts',
+                backText: '← Back to Short Films',
+                categoryCrumb: 'Short Films',
+                synopsis: 'An original horror short film from The Immortal Vault. Official key art and full synopsis coming soon.',
+                credits: {
+                    'Created By': 'Jeremy Hollenbeck',
+                    'Production Studio': 'The Immortal Vault'
+                }
+            },
+            'film-project-inheritance': {
+                title: 'Inheritance',
+                eyebrow: '// Feature Film — In Development',
+                genre: 'Horror / Feature Film',
+                status: 'In Development',
+                type: 'Feature Film',
+                poster: '',
+                backLink: '/archive?tab=features',
+                backText: '← Back to Feature Films',
+                categoryCrumb: 'Feature Films',
+                synopsis: 'An upcoming feature film project from The Immortal Vault. Official poster and full synopsis to be announced.',
+                credits: {
+                    'Created By': 'Jeremy Hollenbeck',
+                    'Production Studio': 'The Immortal Vault'
+                }
+            },
             // ── Released Shorts (Actual Posters) ──
             'film-short-cornfield-brute': {
                 title: 'The Brute',
@@ -1210,16 +1243,28 @@
             document.getElementById('status-pill').textContent = project.status;
 
             // Poster & Glow
-            let posterSrc = project.poster;
-            // Handle root vs subfolder
-            if (!window.location.pathname.includes('/coming-soon/')) {
-                posterSrc = posterSrc.replace(/^..//, '');
-            }
             const pImg = document.getElementById('p-img');
             const pBlur = document.getElementById('p-blur');
-            pImg.src = posterSrc;
-            pImg.alt = project.title;
-            pBlur.style.backgroundImage = 'url("' + posterSrc + '")';
+            if (project.poster) {
+                let posterSrc = project.poster;
+                if (!window.location.pathname.includes('/coming-soon/')) {
+                    posterSrc = posterSrc.replace(/^..\//, '');
+                }
+                pImg.style.display = 'block';
+                pImg.src = posterSrc;
+                pImg.alt = project.title;
+                pBlur.style.backgroundImage = 'url("' + posterSrc + '")';
+            } else {
+                pImg.style.display = 'none';
+                pBlur.style.background = 'radial-gradient(circle at 50% 35%, rgba(16, 185, 129, 0.28), #040706 72%)';
+                if (!document.getElementById('poster-tba-label')) {
+                    const label = document.createElement('div');
+                    label.id = 'poster-tba-label';
+                    label.style.cssText = 'position:relative;z-index:2;text-align:center;padding:32px;';
+                    label.innerHTML = '<div style="font-family:var(--mono);font-size:0.65rem;letter-spacing:3px;text-transform:uppercase;color:var(--red2);margin-bottom:12px;">The Immortal Vault</div><div style="font-family:var(--display);font-size:2.6rem;letter-spacing:2px;color:#fff;text-transform:uppercase;line-height:1;">' + project.title + '</div><div style="font-family:var(--mono);font-size:0.58rem;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-top:14px;">Poster TBA</div>';
+                    pImg.parentElement.appendChild(label);
+                }
+            }
 
             // Headings & Info
             document.getElementById('p-eyebrow').textContent = project.eyebrow;

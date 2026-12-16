@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Novels &amp; Literature — The Immortal Vault</title>
+    <title>Novels &amp; Fiction — The Immortal Vault</title>
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1MSCZ5M4Z4"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
@@ -11,335 +11,16 @@
         gtag('js', new Date());
         gtag('config', 'G-1MSCZ5M4Z4');
     </script>
-    <meta name="description" content="Explore original horror, sci-fi, and dark fantasy novels from The Immortal Vault by Jeremy Hollenbeck.">
+    <meta name="description" content="Original novels and written works from The Immortal Vault.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://theimmortalvault.com/narrative-fiction">
     <meta name="theme-color" content="#050807">
-    <meta property="og:site_name" content="The Immortal Vault">
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Novels &amp; Literature — The Immortal Vault">
-    <meta property="og:description" content="Explore original horror, sci-fi, and dark fantasy novels from The Immortal Vault.">
-    <meta property="og:url" content="https://theimmortalvault.com/narrative-fiction">
-    <meta property="og:image" content="https://theimmortalvault.com/ParallelPoster.png">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Novels &amp; Literature — The Immortal Vault">
-    <meta name="twitter:description" content="Explore original horror, sci-fi, and dark fantasy novels from The Immortal Vault.">
-    <meta name="twitter:image" content="https://theimmortalvault.com/ParallelPoster.png">
-    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --black:  #060606; --dark: #0c0c0c; --surface: #111;
-            --border: #1c1c1c; --red: #064e3b; --red2: #10b981;
-            --text:   #d8d4ce; --muted: #4a4a4a;
-            --mono: 'Share Tech Mono', monospace;
-            --serif: 'DM Serif Display', serif;
-            --sans: 'Inter', sans-serif;
-        }
-        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-        html { scroll-behavior: smooth; }
-        body { background: var(--black); color: var(--text); font-family: var(--sans); font-weight: 300; line-height: 1.6; overflow-x: hidden; }
-        body::after { content: ""; position: fixed; inset: 0; background: repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(0,0,0,0.025) 2px, rgba(0,0,0,0.025) 4px); pointer-events: none; z-index: 9000; }
-
-        /* ── Nav ── */
-        nav { position: sticky; top: 0; z-index: 1000; height: 64px; padding: 0 60px; display: flex; align-items: center; justify-content: space-between; background: var(--black); border-bottom: 1px solid var(--border); }
-        .nav-logo { font-family: var(--mono); font-size: 0.85rem; letter-spacing: 4px; text-transform: uppercase; text-decoration: none; color: var(--text); white-space: nowrap; }
-        .nav-logo::after { content: "_"; color: var(--red2); animation: blink 1.2s step-end infinite; }
-        @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0} }
-        .nav-links { display: flex; gap: 28px; list-style: none; }
-        .nav-links a { text-decoration: none; color: #e0e0e0; font-family: var(--mono); font-size: 0.6rem; letter-spacing: 2px; text-transform: uppercase; transition: color 0.2s; white-space: nowrap; }
-        .nav-links a::before { content: "/ "; color: var(--red); opacity: 0; transition: opacity 0.2s; }
-        .nav-links a:hover { color: var(--text); }
-        .nav-links a:hover::before { opacity: 1; }
-        .nav-links a.active { color: var(--text); }
-        .nav-links a.active::before { opacity: 1; }
-        .hamburger { display: none; flex-direction: column; gap: 5px; background: none; border: none; cursor: pointer; padding: 4px; flex-shrink: 0; }
-        .hamburger span { display: block; width: 20px; height: 1px; background: var(--text); transition: all 0.3s; }
-        .hamburger.open span:nth-child(1) { transform: translateY(6px) rotate(45deg); background: var(--red2); }
-        .hamburger.open span:nth-child(2) { opacity: 0; }
-        .hamburger.open span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); background: var(--red2); }
-        .mobile-menu { position: fixed; inset: 0; background: var(--black); z-index: 999; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 36px; max-height: 0; overflow: hidden; transition: max-height 0.4s ease; }
-        .mobile-menu.open { max-height: 100vh; }
-        .mobile-menu a { font-family: var(--mono); font-size: 1.1rem; letter-spacing: 4px; text-transform: uppercase; text-decoration: none; color: var(--muted); transition: color 0.2s; }
-        .mobile-menu a:hover { color: var(--red2); }
-
-        /* ── Page Header ── */
-        .page-header {
-            padding: 80px 60px 48px;
-            border-bottom: 1px solid var(--border);
-            display: flex;
-            align-items: flex-end;
-            justify-content: space-between;
-            gap: 40px;
-        }
-        .page-eyebrow { font-family: var(--mono); font-size: 0.6rem; letter-spacing: 4px; text-transform: uppercase; color: var(--red2); margin-bottom: 14px; }
-        .page-title { font-family: var(--serif); font-size: clamp(3rem, 7vw, 5.8rem); line-height: 1; color: var(--text); }
-        .page-title em { font-style: italic; color: var(--red2); }
-        .page-count { font-family: var(--mono); font-size: 0.6rem; letter-spacing: 3px; color: var(--muted); text-transform: uppercase; white-space: nowrap; }
-
-        /* ── Filter Bar ── */
-        .filter-bar {
-            padding: 18px 60px;
-            border-bottom: 1px solid var(--border);
-            display: flex;
-            gap: 12px;
-            background: var(--dark);
-            position: sticky;
-            top: 64px;
-            z-index: 900;
-        }
-        .filter-btn {
-            font-family: var(--mono);
-            font-size: 0.6rem;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-            color: var(--muted);
-            background: none;
-            border: 1px solid var(--border);
-            padding: 10px 22px;
-            cursor: pointer;
-            transition: all 0.25s ease;
-        }
-        .filter-btn:hover { color: var(--text); border-color: var(--red2); background: rgba(5, 150, 105,0.1); }
-        .filter-btn.active { color: #fff; border-color: var(--red2); background: rgba(5, 150, 105,0.35); font-weight: 500; }
-
-        /* ── Section Heading Bar ── */
-        .section-heading-bar {
-            padding: 48px 60px 24px;
-            display: flex;
-            align-items: flex-end;
-            justify-content: space-between;
-            border-bottom: 1px solid var(--border);
-            background: var(--dark);
-        }
-        .section-eyebrow {
-            font-family: var(--mono);
-            font-size: 0.55rem;
-            letter-spacing: 4px;
-            text-transform: uppercase;
-            color: var(--red2);
-            margin-bottom: 8px;
-        }
-        .section-title {
-            font-family: var(--serif);
-            font-size: clamp(2rem, 3.8vw, 3rem);
-            line-height: 1.1;
-            color: var(--text);
-        }
-        .section-title em {
-            font-style: italic;
-            color: var(--red2);
-        }
-        .section-badge {
-            font-family: var(--mono);
-            font-size: 0.55rem;
-            letter-spacing: 3px;
-            color: var(--muted);
-            text-transform: uppercase;
-            white-space: nowrap;
-        }
-
-        .vault-divider {
-            position: relative;
-            height: 64px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background: var(--black);
-            padding: 0 60px;
-            border-bottom: 1px solid var(--border);
-        }
-        .vault-divider-inner {
-            width: 100%;
-            height: 1px;
-            background: linear-gradient(90deg, transparent 0%, var(--border) 20%, var(--border) 80%, transparent 100%);
-            position: relative;
-        }
-        .vault-divider-inner::after {
-            content: "◆";
-            position: absolute;
-            left: 50%;
-            top: 50%;
-            transform: translate(-50%, -50%);
-            background: var(--black);
-            padding: 0 16px;
-            color: var(--red2);
-            font-size: 0.65rem;
-        }
-
-        /* ── Novels Grids ── */
-        .films-grid {
-            padding: 48px 60px 72px;
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 28px;
-            background: var(--black);
-        }
-
-        .film-card {
-            background: var(--dark);
-            border: 1px solid var(--border);
-            text-decoration: none;
-            color: var(--text);
-            display: flex;
-            flex-direction: column;
-            overflow: hidden;
-            position: relative;
-            transition: border-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
-        }
-        .film-card:hover {
-            border-color: var(--red2);
-            transform: translateY(-4px);
-            box-shadow: 0 16px 40px rgba(0,0,0,0.85);
-        }
-
-        .film-card::before {
-            content: "";
-            position: absolute;
-            top: 0; left: 0; right: 0;
-            height: 2px;
-            background: var(--red2);
-            transform: scaleX(0);
-            transform-origin: left;
-            transition: transform 0.3s ease;
-            z-index: 3;
-        }
-        .film-card:hover::before {
-            transform: scaleX(1);
-        }
-
-        /* Card Poster Image Frame */
-        .film-card-img {
-            position: relative;
-            width: 100%;
-            background: #040404;
-            overflow: hidden;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-        .feature-card-img,
-        .short-card-img {
-            aspect-ratio: 2 / 3;
-        }
-
-        /* Ambient blurred backdrop */
-        .poster-blur {
-            position: absolute;
-            inset: -14px;
-            background-size: cover;
-            background-position: center;
-            filter: blur(22px) brightness(0.3) saturate(1.25);
-            transform: scale(1.15);
-            opacity: 0.9;
-            pointer-events: none;
-            z-index: 1;
-        }
-
-        /* Uncropped centered crisp poster */
-        .poster-main {
-            position: relative;
-            z-index: 2;
-            width: 100%;
-            height: 100%;
-            object-fit: contain;
-            display: block;
-            filter: grayscale(10%);
-            transition: transform 0.4s ease, filter 0.4s ease;
-        }
-        .film-card:hover .poster-main {
-            transform: scale(1.03);
-            filter: grayscale(0%);
-        }
-
-        .film-card-body {
-            padding: 22px 20px 24px;
-            display: flex;
-            flex-direction: column;
-            gap: 8px;
-            background: var(--dark);
-            border-top: 1px solid var(--border);
-            flex: 1;
-        }
-        .film-card-tag {
-            font-family: var(--mono);
-            font-size: 0.52rem;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-            color: var(--red2);
-        }
-        .film-card-title {
-            font-family: var(--serif);
-            font-size: 1.35rem;
-            line-height: 1.2;
-            color: var(--text);
-            transition: color 0.2s;
-        }
-        .film-card:hover .film-card-title {
-            color: #fff;
-        }
-        .film-card-meta {
-            font-family: var(--mono);
-            font-size: 0.52rem;
-            letter-spacing: 2px;
-            color: var(--muted);
-            margin-top: auto;
-            padding-top: 8px;
-        }
-
-        /* Responsive Breakpoints */
-        @media (max-width: 1200px) {
-            .films-grid { grid-template-columns: repeat(3, 1fr); gap: 22px; padding: 40px 40px 60px; }
-            .page-header, .filter-bar, .section-heading-bar, .vault-divider { padding-left: 40px; padding-right: 40px; }
-            nav { padding: 0 40px; }
-        }
-        @media (max-width: 850px) {
-            .films-grid { grid-template-columns: repeat(2, 1fr); gap: 18px; padding: 32px 24px 50px; }
-            .page-header, .filter-bar, .section-heading-bar, .vault-divider { padding-left: 24px; padding-right: 24px; }
-            nav { padding: 0 24px; }
-            .nav-links { display: none; }
-            .hamburger { display: flex; }
-            .filter-bar { gap: 8px; overflow-x: auto; -webkit-overflow-scrolling: touch; }
-            .filter-btn { padding: 8px 14px; font-size: 0.54rem; white-space: nowrap; }
-            .page-title { font-size: 3rem; }
-            .section-title { font-size: 2rem; }
-        }
-        @media (max-width: 540px) {
-            .films-grid { grid-template-columns: 1fr; gap: 20px; padding: 24px 18px 40px; }
-            .page-header, .filter-bar, .section-heading-bar, .vault-divider { padding-left: 18px; padding-right: 18px; }
-            nav { padding: 0 18px; }
-            .page-header { flex-direction: column; align-items: flex-start; gap: 12px; }
-            .section-heading-bar { flex-direction: column; align-items: flex-start; gap: 8px; }
-        }
-
-        footer {
-            padding: 28px 60px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            border-top: 1px solid var(--border);
-            background: var(--black);
-        }
-        .footer-logo { font-family: var(--mono); font-size: 0.7rem; letter-spacing: 4px; color: var(--muted); text-transform: uppercase; }
-        .footer-logo span { color: var(--red); }
-        .footer-copy { font-family: var(--mono); font-size: 0.55rem; letter-spacing: 2px; color: var(--muted); }
-        .footer-social { display: flex; align-items: center; gap: 8px; }
-        .social-icon svg { width: 18px; height: 18px; fill: currentColor; }
-        .social-icon {
-            width: 40px; height: 40px;
-            display: inline-flex; align-items: center; justify-content: center;
-            border: 1px solid var(--red2); background: rgba(5, 150, 105, 0.2);
-            color: #f3eee8; text-decoration: none; font-family: var(--mono);
-            font-size: 1rem; font-weight: 600; letter-spacing: 1px; transition: all 0.2s;
-        }
-        .social-icon:hover { color: #fff; border-color: #10b981; background: rgba(5, 150, 105, 0.45); transform: translateY(-1px); }
-        .footer-right { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; justify-content: flex-end; }
-        .footer-email { font-family: var(--mono); font-size: 0.52rem; letter-spacing: 2px; color: var(--muted); text-transform: uppercase; }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Share+Tech+Mono&family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/styles.css">
 </head>
 <body>
 
-    <!-- Main Navigation -->
-    <nav>
+    <nav class="site-nav">
         <a href="/" class="nav-logo">THE IMMORTAL VAULT</a>
         <ul class="nav-links">
             <li><a href="/">Home</a></li>
@@ -347,138 +28,54 @@
             <li><a href="/archive" class="active">Archive</a></li>
             <li><a href="/dispatch">Dispatches</a></li>
             <li><a href="/about">About</a></li>
-            <li><a href="/contact">Contact</a></li>
+            <li><a href="/contact" class="nav-cta">Contact</a></li>
         </ul>
-        <button class="hamburger" id="hamburger" aria-label="Menu">
+        <button class="hamburger" id="hamburger" aria-label="Toggle Menu" aria-expanded="false">
             <span></span><span></span><span></span>
         </button>
     </nav>
 
-    <!-- Mobile Menu -->
     <div class="mobile-menu" id="mobile-menu">
         <a href="/">Home</a>
         <a href="/slate">Active Slate</a>
-        <a href="/archive">Archive</a>
+        <a href="/archive" class="active">Archive</a>
         <a href="/dispatch">Dispatches</a>
         <a href="/about">About</a>
         <a href="/contact">Contact</a>
     </div>
 
-    <!-- Header -->
-    <header class="page-header">
-        <div>
-            <div class="page-eyebrow">The Archive // Published Literature &amp; Fiction</div>
-            <h1 class="page-title">Novels &amp; <em>Literature</em></h1>
+    <header class="page-hero">
+        <div class="wrap">
+            <div class="page-hero-row">
+                <div>
+                    <p class="eyebrow">// Published Literature &amp; Fiction</p>
+                    <h1 class="page-title">Novels &amp; <em>Fiction</em></h1>
+                    <p class="page-lead">Original fiction from The Immortal Vault.</p>
+                </div>
+                <div class="page-meta-badge">1 Novel Archived</div>
+            </div>
         </div>
-        <div class="page-count" id="header-count">6 Works Archived</div>
     </header>
 
-    <!-- Sticky Filter Bar -->
-    <div class="filter-bar">
-        <button class="filter-btn active" data-filter="all">All Works (6)</button>
-        <button class="filter-btn" data-filter="novel">Novels (4)</button>
-        <button class="filter-btn" data-filter="fiction">Short Fiction &amp; Lore (2)</button>
-    </div>
-
-    <!-- 01 NOVELS GROUP -->
-    <div id="novels-group">
-        <div class="section-heading-bar">
-            <div>
-                <div class="section-eyebrow">01 // Full-Length Books</div>
-                <h2 class="section-title">Original <em>Novels</em></h2>
+    <section class="section-block">
+        <div class="wrap">
+            <div class="cards-grid">
+                <a href="/coming-soon/?item=spooky-town" class="archive-card">
+                    <div class="archive-card-media">
+                        <div class="poster-blur" style="background-image: url('/SpookyTownPoster.png');"></div>
+                        <img src="/SpookyTownPoster.png" alt="Spooky Town" class="poster-main" loading="lazy">
+                    </div>
+                    <div class="archive-card-body">
+                        <div class="archive-card-tag">Middle Grade Fantasy / Horror</div>
+                        <div class="archive-card-title">Spooky Town</div>
+                        <div class="archive-card-meta">Original Novel</div>
+                    </div>
+                </a>
             </div>
-            <div class="section-badge">4 Novels in Vault</div>
         </div>
-        <div class="films-grid" id="novels-grid">
-            <a href="/written-work.html?item=parallel" class="film-card feature-film-card">
-                <div class="film-card-img feature-card-img">
-                    <div class="poster-blur" style="background-image: url('ParallelPoster.png');"></div>
-                    <img src="ParallelPoster.png" alt="Parallel" class="poster-main" loading="lazy">
-                </div>
-                <div class="film-card-body">
-                    <div class="film-card-tag">Sci-Fi / Thriller</div>
-                    <div class="film-card-title">Parallel</div>
-                    <div class="film-card-meta">Original Novel // In Development</div>
-                </div>
-            </a>
-            <a href="/written-work.html?item=quantum-travellers" class="film-card feature-film-card">
-                <div class="film-card-img feature-card-img">
-                    <div class="poster-blur" style="background-image: url('QuantumTravellersPoster.png');"></div>
-                    <img src="QuantumTravellersPoster.png" alt="Quantum Travellers" class="poster-main" loading="lazy">
-                </div>
-                <div class="film-card-body">
-                    <div class="film-card-tag">Middle Grade Sci-Fi</div>
-                    <div class="film-card-title">Quantum Travellers</div>
-                    <div class="film-card-meta">Original Novel // In Development</div>
-                </div>
-            </a>
-            <a href="/written-work.html?item=spooky-town" class="film-card feature-film-card">
-                <div class="film-card-img feature-card-img">
-                    <div class="poster-blur" style="background-image: url('SpookyTownPoster.png');"></div>
-                    <img src="SpookyTownPoster.png" alt="Spooky Town" class="poster-main" loading="lazy">
-                </div>
-                <div class="film-card-body">
-                    <div class="film-card-tag">Middle Grade Fantasy / Horror</div>
-                    <div class="film-card-title">Spooky Town</div>
-                    <div class="film-card-meta">Original Novel // In Development</div>
-                </div>
-            </a>
-            <a href="/written-work.html?item=astrals" class="film-card feature-film-card">
-                <div class="film-card-img feature-card-img">
-                    <div class="poster-blur" style="background-image: url('AstralsPoster.png');"></div>
-                    <img src="AstralsPoster.png" alt="Astrals" class="poster-main" loading="lazy">
-                </div>
-                <div class="film-card-body">
-                    <div class="film-card-tag">Middle Grade / Portal Fantasy</div>
-                    <div class="film-card-title">Astrals</div>
-                    <div class="film-card-meta">Original Novel // In Development</div>
-                </div>
-            </a>
-        </div>
-    </div>
+    </section>
 
-    <!-- VAULT DIVIDER -->
-    <div class="vault-divider" id="vault-divider">
-        <div class="vault-divider-inner"></div>
-    </div>
-
-    <!-- 02 SHORT FICTION & LORE GROUP -->
-    <div id="fiction-group">
-        <div class="section-heading-bar">
-            <div>
-                <div class="section-eyebrow">02 // Short Fiction &amp; Lore</div>
-                <h2 class="section-title">Short <em>Fiction</em></h2>
-            </div>
-            <div class="section-badge">2 Stories Archived</div>
-        </div>
-        <div class="films-grid" id="fiction-grid">
-            <a href="/written-work.html?item=the-three-rips" class="film-card feature-film-card">
-                <div class="film-card-img feature-card-img">
-                    <div class="poster-blur" style="background-image: url('TheThreeRipsPoster.png');"></div>
-                    <img src="TheThreeRipsPoster.png" alt="The Three Rips" class="poster-main" loading="lazy">
-                </div>
-                <div class="film-card-body">
-                    <div class="film-card-tag">Sci-Fi / Cosmic Horror</div>
-                    <div class="film-card-title">The Three Rips</div>
-                    <div class="film-card-meta">Short Story // Original Production</div>
-                </div>
-            </a>
-            <a href="/written-work.html?item=malify" class="film-card feature-film-card">
-                <div class="film-card-img feature-card-img">
-                    <div class="poster-blur" style="background-image: url('MalifyPoster.png?v=20261031c');"></div>
-                    <img src="MalifyPoster.png?v=20261031c" alt="Malify" class="poster-main" loading="lazy">
-                </div>
-                <div class="film-card-body">
-                    <div class="film-card-tag">Horror / Comedy</div>
-                    <div class="film-card-title">Malify</div>
-                    <div class="film-card-meta">Vampire Tale &amp; Screenplay</div>
-                </div>
-            </a>
-        </div>
-    </div>
-
-    <!-- Footer -->
-    <footer>
+    <footer class="site-footer">
         <div class="footer-logo">THE <span>IMMORTAL</span> VAULT</div>
         <div class="footer-social" aria-label="Social media">
             <a class="social-icon" href="https://www.facebook.com/theimmortalvault/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
@@ -487,53 +84,15 @@
             <a class="social-icon" href="https://www.youtube.com/@TheImmortalVault" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
         </div>
         <div class="footer-right">
-            <div class="footer-email">inquiries@theimmortalvault.com</div>
+            <a href="mailto:inquiries@theimmortalvault.com" class="footer-email">inquiries@theimmortalvault.com</a>
+            <a class="footer-link" href="/privacy-policy">Privacy Policy</a>
+            <div class="footer-copy">&copy; 2026 — All Works Reserved</div>
         </div>
     </footer>
 
-    <!-- Interactive Filter Script -->
-    <script>
-        // Mobile menu toggle
-        const hamburger = document.getElementById('hamburger');
-        const mobileMenu = document.getElementById('mobile-menu');
-        hamburger.addEventListener('click', () => {
-            hamburger.classList.toggle('open');
-            mobileMenu.classList.toggle('open');
-        });
-
-        // Filter Logic
-        const filterBtns = document.querySelectorAll('.filter-btn');
-        const novelsGroup = document.getElementById('novels-group');
-        const fictionGroup = document.getElementById('fiction-group');
-        const vaultDivider = document.getElementById('vault-divider');
-        const headerCount = document.getElementById('header-count');
-
-        function setFilter(filter) {
-            filterBtns.forEach(b => b.classList.toggle('active', b.dataset.filter === filter));
-
-            if (filter === 'all') {
-                novelsGroup.style.display = 'block';
-                fictionGroup.style.display = 'block';
-                vaultDivider.style.display = 'flex';
-                headerCount.textContent = '6 Works Archived';
-            } else if (filter === 'novel') {
-                novelsGroup.style.display = 'block';
-                fictionGroup.style.display = 'none';
-                vaultDivider.style.display = 'none';
-                headerCount.textContent = '4 Novels Archived';
-            } else if (filter === 'fiction') {
-                novelsGroup.style.display = 'none';
-                fictionGroup.style.display = 'block';
-                vaultDivider.style.display = 'none';
-                headerCount.textContent = '2 Stories Archived';
-            }
-        }
-
-        filterBtns.forEach(btn => {
-            btn.addEventListener('click', () => {
-                setFilter(btn.dataset.filter);
-            });
-        });
+    <script type="module">
+        import { initNavigation } from '/assets/site.js';
+        initNavigation();
     </script>
 </body>
 </html>
