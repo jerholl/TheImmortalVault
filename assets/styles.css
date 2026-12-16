@@ -62,6 +62,17 @@ body::before {
     z-index: 0;
 }
 
+/* Faint overgrown vault backdrop across the site */
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: url('/assets/vault-bg.jpg') center / cover no-repeat;
+    opacity: 0.13;
+    pointer-events: none;
+    z-index: 0;
+}
+
 a { color: inherit; }
 
 .wrap {
@@ -378,17 +389,19 @@ a { color: inherit; }
     padding: clamp(64px, 8vw, 110px) 0 clamp(56px, 7vw, 84px);
     border-bottom: 1px solid var(--border);
     overflow: hidden;
-    background: radial-gradient(circle at 78% 36%, rgba(6, 78, 59, 0.34), transparent 48%),
-                radial-gradient(circle at 20% 80%, rgba(16, 185, 129, 0.06), transparent 44%),
-                var(--bg);
+    background:
+        linear-gradient(90deg, rgba(5, 8, 7, 0.9) 0%, rgba(5, 8, 7, 0.58) 52%, rgba(5, 8, 7, 0.34) 100%),
+        linear-gradient(180deg, rgba(5, 8, 7, 0.32) 0%, rgba(5, 8, 7, 0.92) 100%),
+        url('/assets/vault-bg.jpg') center right / cover no-repeat;
+    z-index: 1;
 }
 
 .hero-grid-lines {
     position: absolute;
     inset: 0;
     background-image:
-        linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+        linear-gradient(to right, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
     background-size: 96px 96px;
     mask-image: radial-gradient(circle at 70% 45%, #000 15%, transparent 75%);
     -webkit-mask-image: radial-gradient(circle at 70% 45%, #000 15%, transparent 75%);
@@ -396,25 +409,7 @@ a { color: inherit; }
 }
 
 .hero-orb {
-    position: absolute;
-    right: 6%;
-    top: 46%;
-    transform: translateY(-50%);
-    width: clamp(240px, 34vw, 460px);
-    height: clamp(240px, 34vw, 460px);
-    border-radius: 50%;
-    border: 1px solid rgba(16, 185, 129, 0.32);
-    background: radial-gradient(circle at 42% 40%, rgba(16, 185, 129, 0.24), rgba(6, 78, 59, 0.14) 60%, transparent 75%);
-    box-shadow: 0 0 110px rgba(16, 185, 129, 0.16);
-    pointer-events: none;
-}
-
-.hero-orb::after {
-    content: "";
-    position: absolute;
-    inset: 22px;
-    border-radius: 50%;
-    border: 1px dashed rgba(255, 255, 255, 0.08);
+    display: none;
 }
 
 .hero-layout {
@@ -1169,7 +1164,7 @@ a { color: inherit; }
     padding: clamp(64px, 8vw, 104px) var(--pad-x);
     text-align: center;
     border-bottom: 1px solid var(--border);
-    background: radial-gradient(circle at 50% 100%, rgba(16, 185, 129, 0.11), transparent 60%), var(--bg);
+    background: radial-gradient(circle at 50% 100%, rgba(16, 185, 129, 0.14), rgba(5, 8, 7, 0.84) 65%);
     position: relative;
     z-index: 1;
 }
