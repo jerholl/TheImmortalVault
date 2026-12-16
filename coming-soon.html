@@ -376,13 +376,63 @@
             gap: 8px;
         }
         .btn-primary {
-            background: var(--red2);
-            color: #fff;
+            background: var(--red);
+            color: var(--text);
             border: 1px solid var(--red2);
         }
         .btn-primary:hover {
-            background: #b21e1e;
-            box-shadow: 0 0 20px rgba(16, 185, 129, 0.45);
+            background: #327257;
+            box-shadow: 0 0 20px rgba(52, 211, 153, 0.35);
+        }
+
+        /* ── Embedded Video Player ── */
+        .video-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+        .video-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+        .video-title-label {
+            font-family: var(--mono);
+            font-size: 0.6rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--red2);
+        }
+        .video-ext-link {
+            font-family: var(--mono);
+            font-size: 0.56rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--text);
+            text-decoration: none;
+            border-bottom: 1px solid var(--red2);
+            padding-bottom: 2px;
+        }
+        .video-ext-link:hover { color: var(--red2); }
+        .video-frame {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            background: #000;
+            border: 1px solid var(--border);
+            overflow: hidden;
+        }
+        .video-frame iframe {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
         }
         .btn-ghost {
             background: transparent;
@@ -564,6 +614,14 @@
                         <p class="synopsis-text" id="p-synopsis">Logline text goes here.</p>
                     </div>
 
+                    <div class="video-card" id="video-card" style="display: none;">
+                        <div class="video-header">
+                            <span class="video-title-label">// Watch Film</span>
+                            <a href="#" target="_blank" rel="noopener noreferrer" class="video-ext-link" id="video-ext-link">Watch on YouTube &nearr;</a>
+                        </div>
+                        <div class="video-frame" id="video-frame"></div>
+                    </div>
+
                     <div class="credits-card" id="credits-card">
                         <div class="credits-title">// Key Production Credits</div>
                         <div class="credits-list" id="credits-list">
@@ -572,8 +630,8 @@
                     </div>
 
                     <div class="action-row">
-                        <a href="/films?filter=short" class="btn btn-primary" id="btn-back">← Back to Short Films</a>
-                        <a href="/films" class="btn btn-ghost">Browse Full Vault →</a>
+                        <a href="/archive?tab=shorts" class="btn btn-primary" id="btn-back">← Back to Short Films</a>
+                        <a href="/archive" class="btn btn-ghost">Browse Full Archive →</a>
                     </div>
                 </div>
             </div>
@@ -621,15 +679,67 @@
             // ── Short Films ──
             'film-short-cursed-ring': {
                 title: 'Cursed Ring',
-                eyebrow: '// Short Film — The Immortal Vault',
+                eyebrow: '// Short Film — Released Original Production',
                 genre: 'Horror',
-                status: 'In Vault Archive',
+                status: 'Released',
                 type: 'Original Short Film',
                 poster: '',
+                youtubeId: 'h2eWerxZoA8',
                 backLink: '/archive?tab=shorts',
                 backText: '← Back to Short Films',
                 categoryCrumb: 'Short Films',
-                synopsis: 'An original horror short film from The Immortal Vault. Official key art and full synopsis coming soon.',
+                synopsis: 'An original horror short film from The Immortal Vault. Watch the full film directly below.',
+                credits: {
+                    'Created By': 'Jeremy Hollenbeck',
+                    'Production Studio': 'The Immortal Vault'
+                }
+            },
+            'film-short-carl-and-belle': {
+                title: 'Carl and Belle',
+                eyebrow: '// Short Film — Finished Work',
+                genre: 'Short Film',
+                status: 'Released',
+                type: 'Original Short Film',
+                poster: '',
+                youtubeId: 'OGOkqipml0M',
+                backLink: '/archive?tab=shorts',
+                backText: '← Back to Short Films',
+                categoryCrumb: 'Short Films',
+                synopsis: 'A finished short film from The Immortal Vault. Watch the complete film below.',
+                credits: {
+                    'Created By': 'Jeremy Hollenbeck',
+                    'Production Studio': 'The Immortal Vault'
+                }
+            },
+            'film-short-carl-and-evelyne': {
+                title: 'Carl and Evelyne',
+                eyebrow: '// Short Film — Finished Work',
+                genre: 'Short Film',
+                status: 'Released',
+                type: 'Original Short Film',
+                poster: '',
+                youtubeId: 'i6pUyWUNuGY',
+                backLink: '/archive?tab=shorts',
+                backText: '← Back to Short Films',
+                categoryCrumb: 'Short Films',
+                synopsis: 'A finished short film from The Immortal Vault. Watch the complete film below.',
+                credits: {
+                    'Created By': 'Jeremy Hollenbeck',
+                    'Production Studio': 'The Immortal Vault'
+                }
+            },
+            'film-short-work-goals': {
+                title: 'Work Goals',
+                eyebrow: '// Short Film — Finished Work',
+                genre: 'Short Film',
+                status: 'Released',
+                type: 'Original Short Film',
+                poster: '',
+                youtubeId: '5LXiHAYRYts',
+                backLink: '/archive?tab=shorts',
+                backText: '← Back to Short Films',
+                categoryCrumb: 'Short Films',
+                synopsis: 'A finished short film from The Immortal Vault. Watch the complete film below.',
                 credits: {
                     'Created By': 'Jeremy Hollenbeck',
                     'Production Studio': 'The Immortal Vault'
@@ -723,6 +833,7 @@
                 status: 'Released // 2026',
                 type: 'Original Short Film',
                 poster: '../TheRustlePoster.jpg?v=20261031b',
+                youtubeId: 'nX-cuOYBdSo',
                 backLink: '/films?filter=released-shorts',
                 backText: '← Back to Released Shorts',
                 categoryCrumb: 'Short Films',
@@ -742,6 +853,7 @@
                 status: 'Released // 2026',
                 type: 'Original Short Film',
                 poster: '../HikerPoster.png',
+                youtubeId: 'fn7pjRMi6Ps',
                 backLink: '/films?filter=released-shorts',
                 backText: '← Back to Released Shorts',
                 categoryCrumb: 'Short Films',
@@ -759,6 +871,7 @@
                 status: 'Released // 2026',
                 type: 'Original Short Film',
                 poster: '../BRIGHT LIGHTSPOSTER.png',
+                youtubeId: 'm4G5ByeIV14',
                 backLink: '/films?filter=released-shorts',
                 backText: '← Back to Released Shorts',
                 categoryCrumb: 'Short Films',
@@ -775,6 +888,7 @@
                 status: 'Released // 2026',
                 type: 'Original Short Film',
                 poster: '../PARK BENCH.png',
+                youtubeId: 'OtaeJ_Cz6jo',
                 backLink: '/films?filter=released-shorts',
                 backText: '← Back to Released Shorts',
                 categoryCrumb: 'Short Films',
@@ -791,6 +905,7 @@
                 status: 'Released // 2026',
                 type: 'Original Short Film',
                 poster: '../FATHERPOSTER.png',
+                youtubeId: 'a4Gzb02ZvlE',
                 backLink: '/films?filter=released-shorts',
                 backText: '← Back to Released Shorts',
                 categoryCrumb: 'Short Films',
@@ -807,6 +922,7 @@
                 status: 'Released // 2026',
                 type: 'Original Short Film',
                 poster: '../H i k e r 2.png',
+                youtubeId: 'HU-xLcDkL18',
                 backLink: '/films?filter=released-shorts',
                 backText: '← Back to Released Shorts',
                 categoryCrumb: 'Short Films',
@@ -823,6 +939,7 @@
                 status: 'Released // 2026',
                 type: 'Original Short Film',
                 poster: '../Nightmare.png',
+                youtubeId: 'U2jfU2UONxI',
                 backLink: '/films?filter=released-shorts',
                 backText: '← Back to Released Shorts',
                 categoryCrumb: 'Short Films',
@@ -1261,9 +1378,23 @@
                     const label = document.createElement('div');
                     label.id = 'poster-tba-label';
                     label.style.cssText = 'position:relative;z-index:2;text-align:center;padding:32px;';
-                    label.innerHTML = '<div style="font-family:var(--mono);font-size:0.65rem;letter-spacing:3px;text-transform:uppercase;color:var(--red2);margin-bottom:12px;">The Immortal Vault</div><div style="font-family:var(--display);font-size:2.6rem;letter-spacing:2px;color:#fff;text-transform:uppercase;line-height:1;">' + project.title + '</div><div style="font-family:var(--mono);font-size:0.58rem;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-top:14px;">Poster TBA</div>';
+                    const subLabel = project.youtubeId ? 'Watch Below' : 'Poster TBA';
+                    label.innerHTML = '<div style="font-family:var(--mono);font-size:0.65rem;letter-spacing:3px;text-transform:uppercase;color:var(--red2);margin-bottom:12px;">The Immortal Vault</div><div style="font-family:var(--display);font-size:2.6rem;letter-spacing:2px;color:#fff;text-transform:uppercase;line-height:1;">' + project.title + '</div><div style="font-family:var(--mono);font-size:0.58rem;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-top:14px;">' + subLabel + '</div>';
                     pImg.parentElement.appendChild(label);
                 }
+            }
+
+            // Embedded YouTube Player
+            const videoCard = document.getElementById('video-card');
+            const videoFrame = document.getElementById('video-frame');
+            const videoExt = document.getElementById('video-ext-link');
+            if (project.youtubeId) {
+                videoCard.style.display = 'flex';
+                videoExt.href = 'https://youtu.be/' + project.youtubeId;
+                videoFrame.innerHTML = '<iframe src="https://www.youtube.com/embed/' + project.youtubeId + '?rel=0" title="' + project.title + ' — YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>';
+            } else {
+                videoCard.style.display = 'none';
+                videoFrame.innerHTML = '';
             }
 
             // Headings & Info
