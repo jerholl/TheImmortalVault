@@ -3,25 +3,25 @@
    ========================================================================== */
 
 :root {
-    --bg:           #050807;
-    --bg-elevated:  #0a100e;
-    --surface:      #0f1714;
-    --surface-2:    #141f1b;
-    --border:       #192621;
-    --border-hi:    #273c34;
-    --emerald-deep: #064e3b;
-    --emerald:      #059669;
-    --emerald-hi:   #10b981;
-    --emerald-soft: #6ee7b7;
-    --emerald-glow: rgba(16, 185, 129, 0.24);
+    --bg:           #080a09;
+    --bg-elevated:  #111412;
+    --surface:      #171c19;
+    --surface-2:    #1d2420;
+    --border:       #242d28;
+    --border-hi:    #36463d;
+    --emerald-deep: #275A44;
+    --emerald:      #275A44;
+    --emerald-hi:   #34D399;
+    --emerald-soft: #A7F3D0;
+    --emerald-glow: rgba(39, 90, 68, 0.38);
     --red:          var(--emerald-deep);
     --red-hi:       var(--emerald-hi);
     --red-glow:     var(--emerald-glow);
-    --amber:        #d97706;
-    --steel:        #38bdf8;
-    --text:         #f1ede6;
-    --text-soft:    #b4bab7;
-    --muted:        #717b77;
+    --amber:        #FBBF24;
+    --steel:        #38BDF8;
+    --text:         #EAE6DF;
+    --text-soft:    #C5CDC8;
+    --muted:        #9BA6A0;
     --display:      'Bebas Neue', sans-serif;
     --serif:        'DM Serif Display', serif;
     --mono:         'Share Tech Mono', monospace;
@@ -274,15 +274,16 @@ a { color: inherit; }
 }
 
 .btn-primary {
-    background: #065f46;
+    background: #275A44;
     border-color: var(--emerald-hi);
-    color: #ecfdf5;
+    color: #EAE6DF;
 }
 
 .btn-primary:hover {
-    background: #047857;
-    border-color: #34d399;
-    box-shadow: 0 0 28px rgba(16, 185, 129, 0.35);
+    background: #327257;
+    border-color: #6EE7B7;
+    color: #FFFFFF;
+    box-shadow: 0 0 28px rgba(52, 211, 153, 0.28);
 }
 
 /* ── Section Header ──────────────────────────────────────────────────────── */
@@ -772,9 +773,21 @@ a { color: inherit; }
 }
 
 .status-pill.live {
-    border-color: rgba(16, 185, 129, 0.45);
+    border-color: rgba(52, 211, 153, 0.5);
     color: var(--emerald-soft);
-    background: rgba(16, 185, 129, 0.12);
+    background: rgba(39, 90, 68, 0.32);
+}
+
+.status-pill.released {
+    border-color: #34D399;
+    color: #EAE6DF;
+    background: #275A44;
+}
+
+.status-pill.wip {
+    border-color: rgba(251, 191, 36, 0.45);
+    color: #FDE68A;
+    background: rgba(251, 191, 36, 0.1);
 }
 
 .wip-title {
@@ -1291,7 +1304,12 @@ a { color: inherit; }
 @media (max-width: 820px) {
     .nav-links { display: none; }
     .hamburger { display: flex; }
-    .studio-hero { min-height: auto; }
+    .studio-hero {
+        min-height: auto;
+        background:
+            linear-gradient(180deg, rgba(8, 10, 9, 0.86) 0%, rgba(8, 10, 9, 0.72) 48%, rgba(8, 10, 9, 0.94) 100%),
+            url('/assets/vault-bg.jpg') center / cover no-repeat;
+    }
     .hero-orb { width: 220px; height: 220px; right: -40px; top: 24%; opacity: 0.65; }
     .wip-visual { height: 260px; }
     .dossier-card { grid-template-columns: 1fr; }

@@ -22,7 +22,7 @@
     <meta property="og:url" content="https://theimmortalvault.com/contact">
     <meta property="og:image" content="https://theimmortalvault.com/CulburnPoster.png">
     <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Share+Tech+Mono&family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/assets/styles.css?v=20261216e">
+    <link rel="stylesheet" href="/assets/styles.css?v=20261216f">
     <style>
         .contact-split {
             display: grid;
@@ -212,8 +212,9 @@
                     <textarea class="form-textarea" id="message" name="message" required placeholder="Tell us about your project or inquiry..."></textarea>
                 </div>
 
-                <button type="submit" class="btn btn-primary">Send Transmission &rarr;</button>
+                <button type="submit" class="btn btn-primary" id="submit-btn">Send Transmission &rarr;</button>
                 <div class="form-success" id="form-success">// Message received. We'll be in touch.</div>
+                <div class="form-success" id="form-error" style="color: #FDE68A;">// Unable to send right now. Please email inquiries@theimmortalvault.com directly.</div>
             </form>
         </div>
     </div>
@@ -237,13 +238,36 @@
         import { initNavigation } from '/assets/site.js';
         initNavigation();
 
-        document.getElementById('contact-form').addEventListener('submit', async function(e) {
+        const form = document.getElementById('contact-form');
+        const submitBtn = document.getElementById('submit-btn');
+        const successEl = document.getElementById('form-success');
+        const errorEl = document.getElementById('form-error');
+
+        form.addEventListener('submit', async function(e) {
             e.preventDefault();
-            const data = new FormData(this);
-            const res = await fetch('https://api.web3forms.com/submit', { method: 'POST', body: data });
-            if (res.ok) {
-                this.reset();
-                document.getElementById('form-success').style.display = 'block';
+            successEl.style.display = 'none';
+            errorEl.style.display = 'none';
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Sending...';
+            try {
+                const data = new FormData(this);
+                const res = await fetch('https://api.web3forms.com/submit', {
+                    method: 'POST',
+                    headers: { 'Accept': 'application/json' },
+                    body: data
+                });
+                const json = await res.json().catch(() => ({}));
+                if (res.ok && json.success !== false) {
+                    this.reset();
+                    successEl.style.display = 'block';
+                } else {
+                    errorEl.style.display = 'block';
+                }
+            } catch (err) {
+                errorEl.style.display = 'block';
+            } finally {
+                submitBtn.disabled = false;
+                submitBtn.textContent = 'Send Transmission \u2192';
             }
         });
     </script>
