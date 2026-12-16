@@ -11,340 +11,249 @@
         gtag('js', new Date());
         gtag('config', 'G-1MSCZ5M4Z4');
     </script>
-    <meta name="description" content="Meet Lee Beck, the writer and director behind The Immortal Vault, and explore the mission behind this horror archive.">
+    <meta name="description" content="Meet Jeremy Hollenbeck, writer, director, and creator behind The Immortal Vault—an independent production house spanning narrative film, documentary, true crime audio, and genre fiction.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://theimmortalvault.com/about">
-    <meta name="theme-color" content="#060606">
+    <meta name="theme-color" content="#050807">
     <meta property="og:site_name" content="The Immortal Vault">
     <meta property="og:type" content="profile">
     <meta property="og:title" content="About — The Immortal Vault">
-    <meta property="og:description" content="Learn about Lee Beck and the creative vision behind The Immortal Vault.">
+    <meta property="og:description" content="Learn about Jeremy Hollenbeck and the creative slate behind The Immortal Vault.">
     <meta property="og:url" content="https://theimmortalvault.com/about">
     <meta property="og:image" content="https://theimmortalvault.com/lee.jpg">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="About — The Immortal Vault">
-    <meta name="twitter:description" content="Writer, director, and creator profile for The Immortal Vault.">
-    <meta name="twitter:image" content="https://theimmortalvault.com/lee.jpg">
-    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Share+Tech+Mono&family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/styles.css">
     <style>
-        :root {
-            --black:#060606; --dark:#0c0c0c; --surface:#111;
-            --border:#1c1c1c; --red:#8b0000; --red2:#a31515;
-            --text:#d8d4ce; --muted:#4a4a4a;
-            --mono:'Share Tech Mono',monospace; --serif:'DM Serif Display',serif; --sans:'Inter',sans-serif;
-        }
-        *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
-        html{scroll-behavior:smooth;}
-        body{background:var(--black);color:var(--text);font-family:var(--sans);font-weight:300;line-height:1.6;overflow-x:hidden;}
-        body::after{content:"";position:fixed;inset:0;background:repeating-linear-gradient(0deg,transparent,transparent 2px,rgba(0,0,0,0.025) 2px,rgba(0,0,0,0.025) 4px);pointer-events:none;z-index:9000;}
-
-        nav{position:sticky;top:0;z-index:1000;height:64px;padding:0 60px;display:flex;align-items:center;justify-content:space-between;background:var(--black);border-bottom:1px solid var(--border);}
-        .nav-logo{font-family:var(--mono);font-size:0.85rem;letter-spacing:4px;text-transform:uppercase;text-decoration:none;color:var(--text);white-space:nowrap;}
-        .nav-logo::after{content:"_";color:var(--red2);animation:blink 1.2s step-end infinite;}
-        @keyframes blink{0%,100%{opacity:1}50%{opacity:0}}
-        .nav-links{display:flex;gap:28px;list-style:none;}
-        .nav-links a{text-decoration:none;color:#e0e0e0;font-family:var(--mono);font-size:0.6rem;letter-spacing:2px;text-transform:uppercase;transition:color 0.2s;white-space:nowrap;}
-        .nav-links a::before{content:"/ ";color:var(--red);opacity:0;transition:opacity 0.2s;}
-        .nav-links a:hover,.nav-links a.active{color:var(--text);}
-        .nav-links a:hover::before,.nav-links a.active::before{opacity:1;}
-        .hamburger{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:4px;flex-shrink:0;}
-        .hamburger span{display:block;width:20px;height:1px;background:var(--text);transition:all 0.3s;}
-        .hamburger.open span:nth-child(1){transform:translateY(6px) rotate(45deg);background:var(--red2);}
-        .hamburger.open span:nth-child(2){opacity:0;}
-        .hamburger.open span:nth-child(3){transform:translateY(-6px) rotate(-45deg);background:var(--red2);}
-        .mobile-menu{position:fixed;inset:0;background:var(--black);z-index:999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:36px;max-height:0;overflow:hidden;transition:max-height 0.4s ease;}
-        .mobile-menu.open{max-height:100vh;}
-        .mobile-menu a{font-family:var(--mono);font-size:1.1rem;letter-spacing:4px;text-transform:uppercase;text-decoration:none;color:var(--muted);transition:color 0.2s;}
-        .mobile-menu a:hover{color:var(--red2);}
-
-        /* ── Bio Section ── */
-        .bio-section {
-            padding: 100px 60px;
+        .about-grid {
             display: grid;
-            grid-template-columns: 380px 1fr;
-            gap: 100px;
+            grid-template-columns: 360px 1fr;
+            gap: clamp(36px, 6vw, 88px);
             align-items: start;
-            border-bottom: 1px solid var(--border);
         }
-
-        .bio-photo {
-            position: sticky;
-            top: 96px;
-        }
-
-        .bio-photo-frame {
-            aspect-ratio: 3/4;
-            background: var(--surface);
+        .about-aside { position: sticky; top: 96px; }
+        .about-portrait {
+            aspect-ratio: 3 / 4;
+            background: var(--bg-elevated);
             border: 1px solid var(--border);
             overflow: hidden;
-            display: flex;
-            align-items: flex-end;
-            justify-content: center;
-            padding-bottom: 16px;
             position: relative;
         }
-        .bio-photo-frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-        .bio-photo-frame::after { content: ""; position: absolute; inset: 0; background: rgba(139,0,0,0.04); }
-        .bio-photo-frame span { font-family: var(--mono); font-size: 0.5rem; letter-spacing: 3px; text-transform: uppercase; color: var(--border); position: relative; z-index: 1; }
-
-        .bio-photo-caption {
-            margin-top: 16px;
+        .about-portrait img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .about-caption {
+            margin-top: 14px;
             font-family: var(--mono);
-            font-size: 0.5rem;
-            letter-spacing: 3px;
+            font-size: 0.56rem;
+            letter-spacing: 2.5px;
             color: var(--muted);
             text-transform: uppercase;
         }
-
-        /* Stat blocks under photo */
-        .bio-stats {
+        .about-stats {
             display: grid;
             grid-template-columns: 1fr 1fr;
             gap: 1px;
             background: var(--border);
-            margin-top: 24px;
+            border: 1px solid var(--border);
+            margin-top: 20px;
         }
-        .bio-stat {
-            background: var(--dark);
-            padding: 20px;
+        .about-stat {
+            background: var(--bg-elevated);
+            padding: 18px;
         }
-        .bio-stat-num { font-family: var(--serif); font-size: 2rem; color: var(--text); line-height: 1; }
-        .bio-stat-num em { font-style: italic; color: var(--red2); }
-        .bio-stat-label { font-family: var(--mono); font-size: 0.45rem; letter-spacing: 3px; text-transform: uppercase; color: var(--muted); margin-top: 6px; }
-
-        .bio-eyebrow { font-family: var(--mono); font-size: 0.6rem; letter-spacing: 4px; text-transform: uppercase; color: var(--red2); margin-bottom: 20px; }
-
+        .about-stat-num {
+            font-family: var(--display);
+            font-size: 2.2rem;
+            line-height: 1;
+            color: #fff;
+        }
+        .about-stat-num em { font-style: normal; color: var(--red-hi); }
+        .about-stat-label {
+            font-family: var(--mono);
+            font-size: 0.52rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--muted);
+            margin-top: 6px;
+        }
         .bio-headline {
-            font-family: var(--serif);
-            font-size: clamp(2rem, 4vw, 3.5rem);
-            line-height: 1.1;
-            color: var(--text);
-            margin-bottom: 40px;
+            font-family: var(--display);
+            font-size: clamp(2.4rem, 5vw, 4.2rem);
+            line-height: 0.95;
+            color: #fff;
+            text-transform: uppercase;
+            margin: 14px 0 28px;
         }
-        .bio-headline em { font-style: italic; color: var(--red2); }
-
-        .bio-body {
-            font-size: 0.9rem;
-            color: var(--text);
-            line-height: 2.1;
-            max-width: 580px;
+        .bio-headline em { font-style: normal; color: var(--red-hi); }
+        .bio-copy {
+            font-size: 0.96rem;
+            color: var(--text-soft);
+            line-height: 1.85;
+            max-width: 640px;
         }
-        .bio-body + .bio-body { margin-top: 20px; }
-
-        /* Pull quote */
+        .bio-copy + .bio-copy { margin-top: 18px; }
         .bio-quote {
-            margin: 48px 0;
-            padding-left: 28px;
-            border-left: 2px solid var(--red);
+            margin: 36px 0;
+            padding: 8px 0 8px 24px;
+            border-left: 2px solid var(--red-hi);
             font-family: var(--serif);
             font-style: italic;
-            font-size: clamp(1.2rem, 2vw, 1.6rem);
+            font-size: clamp(1.25rem, 2.2vw, 1.65rem);
             color: var(--text);
-            line-height: 1.5;
         }
-
-        /* ── Influences ── */
-        .influences-section {
-            padding: 80px 60px;
-            background: var(--dark);
-            border-bottom: 1px solid var(--border);
-        }
-        .influences-eyebrow { font-family: var(--mono); font-size: 0.6rem; letter-spacing: 4px; text-transform: uppercase; color: var(--red2); margin-bottom: 40px; }
-        .influences-grid {
+        .partners-grid {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
-            gap: 1px;
-            background: var(--border);
+            gap: 20px;
         }
-        .influence-item {
-            background: var(--dark);
-            padding: 32px;
-            transition: background 0.2s;
+        .partner-card {
+            background: var(--bg-elevated);
+            border: 1px solid var(--border);
+            padding: 28px 24px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
         }
-        .influence-item:hover { background: var(--surface); }
-        .influence-category { font-family: var(--mono); font-size: 0.48rem; letter-spacing: 3px; text-transform: uppercase; color: var(--red); margin-bottom: 16px; }
-        .influence-list { list-style: none; }
-        .influence-list li { font-family: var(--serif); font-size: 1rem; color: var(--text); padding: 6px 0; border-bottom: 1px solid var(--border); }
-        .influence-list li:last-child { border-bottom: none; }
-
-        /* ── Contact CTA ── */
-        .about-contact {
-            padding: 100px 60px;
-            text-align: center;
-            position: relative;
-            overflow: hidden;
+        .partner-title {
+            font-family: var(--display);
+            font-size: 1.7rem;
+            color: #fff;
+            letter-spacing: 1px;
         }
-        .about-contact::before {
-            content: "CONNECT";
-            position: absolute;
-            top: 50%; left: 50%;
-            transform: translate(-50%, -50%);
-            font-family: var(--serif);
-            font-size: clamp(4rem, 12vw, 10rem);
-            color: rgba(139,0,0,0.03);
-            white-space: nowrap;
-            pointer-events: none;
-            letter-spacing: 10px;
+        .partner-copy {
+            font-size: 0.88rem;
+            color: var(--text-soft);
         }
-        .about-contact-label { font-family: var(--mono); font-size: 0.6rem; letter-spacing: 4px; text-transform: uppercase; color: var(--red2); margin-bottom: 20px; position: relative; }
-        .about-contact-title { font-family: var(--serif); font-size: clamp(2rem, 4vw, 3rem); color: var(--text); margin-bottom: 40px; position: relative; }
-        .about-contact-title em { font-style: italic; color: var(--red2); }
-        .about-contact-btn { display: inline-flex; align-items: center; gap: 12px; font-family: var(--mono); font-size: 0.6rem; letter-spacing: 3px; text-transform: uppercase; text-decoration: none; color: var(--muted); border: 1px solid var(--border); padding: 16px 32px; transition: all 0.3s; position: relative; }
-        .about-contact-btn:hover { border-color: var(--red); color: var(--red2); }
-
-        footer{padding:28px 60px;display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--border);}
-        .footer-logo{font-family:var(--mono);font-size:0.7rem;letter-spacing:4px;color:var(--muted);text-transform:uppercase;}
-        .footer-logo span{color:var(--red);}
-        .footer-copy{font-family:var(--mono);font-size:0.55rem;letter-spacing:2px;color:var(--muted);}
-        .footer-social{display:flex;align-items:center;gap:8px;}
-        .social-icon{width:40px;height:40px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--red2);background:rgba(163,21,21,0.2);color:#f3eee8;text-decoration:none;transition:all 0.2s;}
-.social-icon svg{width:18px;height:18px;fill:currentColor;}
-        .social-icon:hover{color:#fff;border-color:#d32626;background:rgba(163,21,21,0.45);transform:translateY(-1px);}
-        .footer-right{display:flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:flex-end;}
-        .footer-email{font-family:var(--mono);font-size:0.52rem;letter-spacing:2px;color:var(--muted);text-transform:uppercase;}
-        .footer-link{font-family:var(--mono);font-size:0.52rem;letter-spacing:2px;color:var(--muted);text-transform:uppercase;text-decoration:none;border-bottom:1px solid transparent;transition:all 0.2s;}
-        .footer-link:hover{color:#fff;border-color:var(--red2);}
-
-        @media(max-width:900px){
-            nav{padding:0 24px;} .nav-links{display:none;} .hamburger{display:flex;}
-            .bio-section{grid-template-columns:1fr;padding:60px 24px;gap:48px;}
-            .bio-photo{position:static;}
-            .bio-photo-frame{max-width:280px;margin:0 auto;}
-            .bio-photo-caption{text-align:center;}
-            .influences-section{padding:60px 24px;}
-            .influences-grid{grid-template-columns:1fr;}
-            .about-contact{padding:80px 24px;}
-            footer{flex-direction:column;gap:10px;text-align:center;padding:28px 24px;}
-            .footer-right{justify-content:center;}
+        @media (max-width: 920px) {
+            .about-grid { grid-template-columns: 1fr; }
+            .about-aside { position: static; max-width: 340px; }
+            .partners-grid { grid-template-columns: 1fr; }
         }
     </style>
 </head>
 <body>
 
-    <nav>
+    <nav class="site-nav">
         <a href="/" class="nav-logo">THE IMMORTAL VAULT</a>
         <ul class="nav-links">
             <li><a href="/">Home</a></li>
-            <li><a href="/films">Films</a></li>
-            <li><a href="/films?filter=short">Short Films</a></li>
-            <li><a href="/narrative-fiction">Novels</a></li>
-            <li><a href="/audio-dramas">Audio Dramas</a></li>
-            <li><a href="/about">About</a></li>
-            <li><a href="/contact">Contact</a></li>
+            <li><a href="/slate">Active Slate</a></li>
+            <li><a href="/archive">Archive</a></li>
+            <li><a href="/dispatch">Dispatches</a></li>
+            <li><a href="/about" class="active">About</a></li>
+            <li><a href="/contact" class="nav-cta">Contact</a></li>
         </ul>
-        <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+        <button class="hamburger" id="hamburger" aria-label="Toggle Menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
     </nav>
+
     <div class="mobile-menu" id="mobile-menu">
         <a href="/">Home</a>
-        <a href="/films">Films</a>
-        <a href="/films?filter=short">Short Films</a>
-        <a href="/narrative-fiction">Novels</a>
-        <a href="/audio-dramas">Audio Dramas</a>
-        <a href="/about">About</a>
+        <a href="/slate">Active Slate</a>
+        <a href="/archive">Archive</a>
+        <a href="/dispatch">Dispatches</a>
+        <a href="/about" class="active">About</a>
         <a href="/contact">Contact</a>
     </div>
 
-    <!-- Bio -->
-    <section class="bio-section">
-        <div class="bio-photo">
-            <div class="bio-photo-frame">
-                <img src="lee.jpg" alt="Lee Beck portrait">
-            </div>
-            <div class="bio-photo-caption">// Lee Beck &nbsp;·&nbsp; Writer / Director</div>
-            <div class="bio-stats">
-                <div class="bio-stat">
-                    <div class="bio-stat-num"><em>00</em></div>
-                    <div class="bio-stat-label">Films</div>
+    <section class="section-block">
+        <div class="wrap">
+            <div class="about-grid">
+                <aside class="about-aside">
+                    <div class="about-portrait">
+                        <img src="/lee.jpg" alt="Jeremy Hollenbeck portrait">
+                    </div>
+                    <div class="about-caption">// Jeremy Hollenbeck &nbsp;&bull;&nbsp; Writer / Director / Producer</div>
+                    <div class="about-stats">
+                        <div class="about-stat">
+                            <div class="about-stat-num"><em>04</em></div>
+                            <div class="about-stat-label">Flagship WIPs</div>
+                        </div>
+                        <div class="about-stat">
+                            <div class="about-stat-num"><em>10</em></div>
+                            <div class="about-stat-label">Released Shorts</div>
+                        </div>
+                        <div class="about-stat">
+                            <div class="about-stat-num"><em>16</em></div>
+                            <div class="about-stat-label">Feature Concepts</div>
+                        </div>
+                        <div class="about-stat">
+                            <div class="about-stat-num"><em>06</em></div>
+                            <div class="about-stat-label">Written Works</div>
+                        </div>
+                    </div>
+                </aside>
+
+                <div>
+                    <p class="eyebrow">// The Creator &amp; Studio</p>
+                    <h1 class="bio-headline">Writer. Director.<br><em>Independent Producer.</em></h1>
+
+                    <p class="bio-copy">
+                        For as long as I can remember (<em>Scream</em>, 1997), I have been a horror fan. I've had my ups and downs with the genre over the years, but I always crawl back. I enjoy horror and adjacent genres across every format—films, documentaries, novels, audiobooks, audio dramas, podcasts, and games.
+                    </p>
+                    <p class="bio-copy">
+                        What keeps me anchored to independent storytelling isn't just chasing a scare—it's the craft of storytelling itself, the legends built inside the genre, and the opportunities independent production creates for collaborators who are building something from the ground up.
+                    </p>
+
+                    <blockquote class="bio-quote">"What's your favorite scary movie?"</blockquote>
+
+                    <p class="bio-copy">
+                        Wes Craven remains one of my favorite directors of all time. Nothing has ever quite topped <em>Scream</em> for me—and that foundation now fuels The Immortal Vault as an independent production house spanning narrative horror shorts, co-produced documentaries, true crime podcasts, audio dramas, and original fiction.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="/slate" class="btn btn-primary">Explore Active Slate</a>
+                        <a href="/archive" class="btn">Browse Full Archive</a>
+                    </div>
                 </div>
-                <div class="bio-stat">
-                    <div class="bio-stat-num"><em>00</em></div>
-                    <div class="bio-stat-label">Stories</div>
-                </div>
-                <div class="bio-stat">
-                    <div class="bio-stat-num"><em>00</em></div>
-                    <div class="bio-stat-label">Scripts</div>
-                </div>
-                <div class="bio-stat">
-                    <div class="bio-stat-num"><em>00</em></div>
-                    <div class="bio-stat-label">Audio Series</div>
-                </div>
-            </div>
-        </div>
-
-        <div class="bio-text">
-            <p class="bio-eyebrow">// The Creator</p>
-            <h1 class="bio-headline">Writer. Director.<br><em>Architect of Dread.</em></h1>
-
-            <p class="bio-body"> For as long as I can remember (scream 1997) I have been a horror fan.
-
-I've had my ups and downs with the genre over the years but I always
-
-crawl back. I enjoy horror and a handful of other genres in many
-
-different formats. That is novels, audiobooks, audiodramas, games, and
-
-more. I'll dabble in scifi and fantasy here and there but there's just something about horror that keeps me around longer. 
-It's not necessarily the spooky feeling or wanting to be scared but the storytelling of it. 
-The legends that have been created in the genre. 
-The opportunities the genre affords to people especially to those who are starting out. 
-It's a forgiving genre and a genre that even the greatest of the greats find their way back to. 
-It's an important genre in the grand scheme of things. 
-Yeah sometimes things go off the walls with gore and blood but sometimes there's also just a damn good story in there. </p>
-
-            <div class="bio-quote">"What's your favorite scary movie?</div>
-
-            <p class="bio-body">Wes Craven is one of my favorite directors of all time. 
-                He introduced me to horror and I'll be honest, while there are a lot of great horror films, 
-                nothing has topped Scream to me but that's probably because I watched it such a young age the nostalgia is just too strong. 
-                Well anyway, enough rambling.  Thanks for coming to my website!</p>
-        </div>
-    </section>
-
-    <!-- Influences -->
-    <section class="influences-section">
-        <p class="influences-eyebrow">// Influences & Obsessions</p>
-        <div class="influences-grid">
-            <div class="influence-item">
-                <div class="influence-category">Film</div>
-                <ul class="influence-list">
-                    <li>Influence Here</li>
-                    <li>Influence Here</li>
-                    <li>Influence Here</li>
-                    <li>Influence Here</li>
-                    <li>Influence Here</li>
-                </ul>
-            </div>
-            <div class="influence-item">
-                <div class="influence-category">Literature</div>
-                <ul class="influence-list">
-                    <li>Influence Here</li>
-                    <li>Influence Here</li>
-                    <li>Influence Here</li>
-                    <li>Influence Here</li>
-                    <li>Influence Here</li>
-                </ul>
-            </div>
-            <div class="influence-item">
-                <div class="influence-category">Audio</div>
-                <ul class="influence-list">
-                    <li>Influence Here</li>
-                    <li>Influence Here</li>
-                    <li>Influence Here</li>
-                    <li>Influence Here</li>
-                    <li>Influence Here</li>
-                </ul>
             </div>
         </div>
     </section>
 
-    <!-- Contact CTA -->
-    <section class="about-contact">
-        <p class="about-contact-label">// Get In Touch</p>
-        <h2 class="about-contact-title">Let's Talk About <em>The Dark</em></h2>
-        <a href="/contact" class="about-contact-btn">Open a Conversation</a>
+    <section class="section-block">
+        <div class="wrap">
+            <div class="section-header">
+                <div class="section-heading-group">
+                    <span class="eyebrow">// Collaborations &amp; Partners</span>
+                    <h2 class="section-title">Production <em>Alliances</em></h2>
+                </div>
+                <a href="/slate" class="btn">See Active Slate &rarr;</a>
+            </div>
+
+            <div class="partners-grid">
+                <div class="partner-card">
+                    <span class="eyebrow">Narrative Film</span>
+                    <h3 class="partner-title">KnightHawk Studios</h3>
+                    <p class="partner-copy">Creative partner behind <em>The Brute</em>, <em>Date Night</em>, <em>The Mimic</em>, and <em>The Rustle</em>—currently co-producing a new untitled short film together.</p>
+                </div>
+                <div class="partner-card">
+                    <span class="eyebrow">Documentary</span>
+                    <h3 class="partner-title">Steinmetz Pictures</h3>
+                    <p class="partner-copy">Co-producing an upcoming documentary examining the grit and grassroots culture of independent professional wrestling.</p>
+                </div>
+                <div class="partner-card">
+                    <span class="eyebrow">True Crime Audio</span>
+                    <h3 class="partner-title">Aimee Gauley</h3>
+                    <p class="partner-copy">Frequent on-screen collaborator (<em>The Brute</em>, <em>Date Night</em>) now featured in an upcoming true crime podcast from The Immortal Vault.</p>
+                </div>
+            </div>
+        </div>
     </section>
 
-    <footer>
+    <section class="contact-band">
+        <p class="eyebrow">// Connect</p>
+        <h2 class="contact-headline">Let's Build <em>Something</em></h2>
+        <p class="contact-sub">Open to co-productions, crew collaborations, casting, and rights conversations.</p>
+        <div>
+            <a href="/contact" class="btn btn-primary">Open Transmission Form &rarr;</a>
+        </div>
+    </section>
+
+    <footer class="site-footer">
         <div class="footer-logo">THE <span>IMMORTAL</span> VAULT</div>
         <div class="footer-social" aria-label="Social media">
             <a class="social-icon" href="https://www.facebook.com/theimmortalvault/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
@@ -353,17 +262,15 @@ Yeah sometimes things go off the walls with gore and blood but sometimes there's
             <a class="social-icon" href="https://www.youtube.com/@TheImmortalVault" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
         </div>
         <div class="footer-right">
-            <div class="footer-email">inquiries@theimmortalvault.com</div>
+            <a href="mailto:inquiries@theimmortalvault.com" class="footer-email">inquiries@theimmortalvault.com</a>
             <a class="footer-link" href="/privacy-policy">Privacy Policy</a>
             <div class="footer-copy">&copy; 2026 — All Works Reserved</div>
         </div>
     </footer>
 
-    <script>
-        const btn = document.getElementById('hamburger');
-        const menu = document.getElementById('mobile-menu');
-        btn.addEventListener('click', () => { btn.classList.toggle('open'); menu.classList.toggle('open'); });
-        menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { btn.classList.remove('open'); menu.classList.remove('open'); }));
+    <script type="module">
+        import { initNavigation } from '/assets/site.js';
+        initNavigation();
     </script>
 </body>
 </html>

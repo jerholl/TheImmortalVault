@@ -11,161 +11,93 @@
         gtag('js', new Date());
         gtag('config', 'G-1MSCZ5M4Z4');
     </script>
-    <meta name="description" content="Read Creature Feature Lab, The Immortal Vault journal featuring horror production notes, filmmaking insights, and new story dispatches.">
+    <meta name="description" content="Read Creature Feature Lab, The Immortal Vault journal featuring production notes, filmmaking dispatches, and development updates.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://theimmortalvault.com/dispatch">
     <link rel="alternate" type="application/rss+xml" title="Creature Feature Lab RSS" href="https://theimmortalvault.com/feed.xml">
-    <meta name="theme-color" content="#060606">
+    <meta name="theme-color" content="#050807">
     <meta property="og:site_name" content="The Immortal Vault">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Creature Feature Lab — The Immortal Vault">
-    <meta property="og:description" content="Explore Creature Feature Lab posts from The Immortal Vault.">
+    <meta property="og:description" content="Production dispatches and updates from The Immortal Vault.">
     <meta property="og:url" content="https://theimmortalvault.com/dispatch">
     <meta property="og:image" content="https://theimmortalvault.com/Story.png">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Creature Feature Lab — The Immortal Vault">
-    <meta name="twitter:description" content="Horror dispatches, production insights, and updates from The Immortal Vault.">
-    <meta name="twitter:image" content="https://theimmortalvault.com/Story.png">
-    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Share+Tech+Mono&family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/styles.css">
     <style>
-        :root {
-            --black: #060606; --dark: #0c0c0c; --surface: #111;
-            --border: #1c1c1c; --red: #8b0000; --red2: #a31515;
-            --text: #d8d4ce; --muted: #4a4a4a;
-            --mono: "Share Tech Mono", monospace;
-            --serif: "DM Serif Display", serif;
-            --sans: "Inter", sans-serif;
-        }
-        * { box-sizing: border-box; margin: 0; padding: 0; }
-        body { background: var(--black); color: var(--text); font-family: var(--sans); line-height: 1.6; overflow-x: hidden; }
-        body::after { content: ""; position: fixed; inset: 0; background: repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(0,0,0,0.025) 2px, rgba(0,0,0,0.025) 4px); pointer-events: none; z-index: 9000; }
-
-        nav { position: sticky; top: 0; z-index: 1000; height: 64px; padding: 0 40px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border); background: var(--black); }
-        .nav-logo { color: var(--text); text-decoration: none; text-transform: uppercase; font-family: var(--mono); letter-spacing: 3px; font-size: 0.75rem; }
-        .nav-logo::after { content: "_"; color: var(--red2); animation: blink 1.2s step-end infinite; }
-        @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0} }
-        .nav-links { list-style: none; display: flex; gap: 20px; }
-        .nav-links a { color: #e0e0e0; text-decoration: none; text-transform: uppercase; font-family: var(--mono); font-size: 0.58rem; letter-spacing: 2px; transition: color 0.2s; }
-        .nav-links a:hover, .nav-links a.active { color: var(--text); }
-        .hamburger { display: none; flex-direction: column; gap: 5px; background: none; border: none; cursor: pointer; padding: 4px; }
-        .hamburger span { display: block; width: 20px; height: 1px; background: var(--text); transition: all 0.3s; }
-        .hamburger.open span:nth-child(1) { transform: translateY(6px) rotate(45deg); background: var(--red2); }
-        .hamburger.open span:nth-child(2) { opacity: 0; }
-        .hamburger.open span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); background: var(--red2); }
-        .mobile-menu { position: fixed; inset: 0; background: var(--black); z-index: 999; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 36px; max-height: 0; overflow: hidden; transition: max-height 0.4s ease; }
-        .mobile-menu.open { max-height: 100vh; }
-        .mobile-menu a { font-family: var(--mono); font-size: 1.1rem; letter-spacing: 4px; text-transform: uppercase; text-decoration: none; color: var(--muted); transition: color 0.2s; }
-        .mobile-menu a:hover { color: var(--red2); }
-
-        .page-header { padding: 70px 40px 30px; border-bottom: 1px solid var(--border); }
-        .eyebrow { font-family: var(--mono); color: var(--red2); letter-spacing: 4px; text-transform: uppercase; font-size: 0.58rem; margin-bottom: 14px; }
-        h1 { font-family: "Montserrat", var(--sans); font-size: clamp(2.3rem, 6vw, 4rem); font-weight: 700; letter-spacing: 2px; text-transform: uppercase; line-height: 1.1; }
-        h1 em { color: var(--red2); font-style: normal; }
-
-        .status { margin: 24px 40px 0; color: var(--muted); font-family: var(--mono); font-size: 0.58rem; letter-spacing: 2px; text-transform: uppercase; }
-
-        .category-bar { margin: 0 40px; padding: 16px 0; border-bottom: 1px solid var(--border); display: flex; gap: 4px; flex-wrap: wrap; }
-        .category-btn { font-family: var(--mono); font-size: 0.55rem; letter-spacing: 3px; text-transform: uppercase; color: var(--muted); background: none; border: 1px solid transparent; padding: 8px 16px; cursor: pointer; transition: all 0.2s; }
-        .category-btn:hover { color: var(--text); border-color: var(--border); }
-        .category-btn.active { color: var(--red2); border-color: var(--red); }
-
-        .posts-grid { margin: 24px 40px 70px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; background: var(--border); }
-        .post-card { background: var(--dark); color: var(--text); text-decoration: none; padding: 26px; min-height: 230px; display: flex; flex-direction: column; gap: 10px; transition: background 0.2s; position: relative; }
-        .post-card:hover { background: var(--surface); }
-        .post-card::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 1px; background: var(--red); transform: scaleX(0); transition: transform 0.3s ease; }
-        .post-card:hover::before { transform: scaleX(1); }
         .post-card-image {
-            width: calc(100% + 52px);
-            margin: -26px -26px 14px;
+            margin: -28px -24px 10px;
             aspect-ratio: 16 / 9;
             overflow: hidden;
             border-bottom: 1px solid var(--border);
-            background: #090909;
+            background: #060608;
         }
         .post-card-image img {
             width: 100%;
             height: 100%;
             object-fit: cover;
             display: block;
-            opacity: 0.9;
-            transition: transform 0.35s ease, opacity 0.35s ease;
+            transition: transform 0.35s ease;
         }
-        .post-card:hover .post-card-image img {
+        .dispatch-card:hover .post-card-image img {
             transform: scale(1.03);
-            opacity: 1;
-        }
-        .post-date { color: var(--red2); font-family: var(--mono); font-size: 0.5rem; letter-spacing: 2px; text-transform: uppercase; }
-        .post-title { font-family: var(--serif); font-size: 1.2rem; line-height: 1.2; }
-        .post-excerpt { color: var(--muted); font-size: 0.86rem; line-height: 1.8; flex: 1; }
-        .post-read { font-family: var(--mono); font-size: 0.5rem; letter-spacing: 3px; text-transform: uppercase; color: var(--muted); transition: color 0.2s; }
-        .post-card:hover .post-read { color: var(--red2); }
-
-        footer { border-top: 1px solid var(--border); padding: 24px 40px; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
-        .footer-logo { font-family: var(--mono); font-size: 0.7rem; letter-spacing: 4px; color: var(--muted); text-transform: uppercase; }
-        .footer-logo span { color: var(--red); }
-        .footer-copy { font-family: var(--mono); font-size: 0.55rem; letter-spacing: 2px; color: var(--muted); text-transform: uppercase; }
-        .footer-social { display: flex; align-items: center; gap: 8px; }
-        .social-icon { width: 40px; height: 40px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--red2); background: rgba(163,21,21,0.2); color: #f3eee8; text-decoration: none; transition: all 0.2s; }
-        .social-icon svg { width: 18px; height: 18px; fill: currentColor; }
-        .social-icon:hover { color: #fff; border-color: #d32626; background: rgba(163,21,21,0.45); transform: translateY(-1px); }
-        .footer-right { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; justify-content: flex-end; }
-        .footer-email { font-family: var(--mono); font-size: 0.52rem; letter-spacing: 2px; color: var(--muted); text-transform: uppercase; }
-        .footer-link { font-family: var(--mono); font-size: 0.52rem; letter-spacing: 2px; color: var(--muted); text-transform: uppercase; text-decoration: none; border-bottom: 1px solid transparent; transition: all 0.2s; }
-        .footer-link:hover { color: #fff; border-color: var(--red2); }
-
-        @media (max-width: 900px) {
-            nav, .page-header, footer { padding-left: 22px; padding-right: 22px; }
-            .category-bar { margin-left: 22px; margin-right: 22px; }
-            .posts-grid, .status { margin-left: 22px; margin-right: 22px; }
-            .posts-grid { grid-template-columns: 1fr; }
-            .nav-links { display: none; }
-            .hamburger { display: flex; }
-            footer { flex-direction: column; text-align: center; }
-            .footer-right { justify-content: center; }
         }
     </style>
 </head>
 <body>
-    <nav>
-        <a href="/" class="nav-logo">The Immortal Vault</a>
+
+    <nav class="site-nav">
+        <a href="/" class="nav-logo">THE IMMORTAL VAULT</a>
         <ul class="nav-links">
             <li><a href="/">Home</a></li>
-            <li><a href="/films">Films</a></li>
-            <li><a href="/audio-dramas">Audio Dramas</a></li>
-            <li><a href="/narrative-fiction">Written Works</a></li>
-            <li><a href="/dispatch" class="active">Creature Feature Lab</a></li>
+            <li><a href="/slate">Active Slate</a></li>
+            <li><a href="/archive">Archive</a></li>
+            <li><a href="/dispatch" class="active">Dispatches</a></li>
             <li><a href="/about">About</a></li>
-            <li><a href="/contact">Contact</a></li>
+            <li><a href="/contact" class="nav-cta">Contact</a></li>
         </ul>
-        <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+        <button class="hamburger" id="hamburger" aria-label="Toggle Menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
     </nav>
+
     <div class="mobile-menu" id="mobile-menu">
         <a href="/">Home</a>
-        <a href="/films">Films</a>
-        <a href="/audio-dramas">Audio Dramas</a>
-        <a href="/narrative-fiction">Written Works</a>
-        <a href="/dispatch">Creature Feature Lab</a>
+        <a href="/slate">Active Slate</a>
+        <a href="/archive">Archive</a>
+        <a href="/dispatch" class="active">Dispatches</a>
         <a href="/about">About</a>
         <a href="/contact">Contact</a>
     </div>
 
-    <header class="page-header">
-        <p class="eyebrow">// The Journal</p>
-        <h1>Creature <em>Feature Lab</em></h1>
+    <header class="page-hero">
+        <div class="wrap">
+            <div class="page-hero-row">
+                <div>
+                    <p class="eyebrow">// Studio Journal</p>
+                    <h1 class="page-title">Creature <em>Feature Lab</em></h1>
+                    <p class="page-lead">Production dispatches, development notes, and behind-the-scenes updates across film, audio, and print.</p>
+                </div>
+                <div class="page-meta-badge" id="status">Loading…</div>
+            </div>
+        </div>
     </header>
 
-    <div class="category-bar">
-        <button class="category-btn active" data-category="all">All</button>
-        <button class="category-btn" data-category="films">Films</button>
-        <button class="category-btn" data-category="books">Books</button>
-        <button class="category-btn" data-category="games">Games</button>
-        <button class="category-btn" data-category="audio-dramas">Audio Dramas</button>
+    <div class="filter-bar">
+        <button class="filter-btn active" data-category="all">All</button>
+        <button class="filter-btn" data-category="films">Films</button>
+        <button class="filter-btn" data-category="books">Books</button>
+        <button class="filter-btn" data-category="games">Games</button>
+        <button class="filter-btn" data-category="audio-dramas">Audio Dramas</button>
     </div>
 
-    <p class="status" id="status">Loading posts...</p>
-    <section class="posts-grid" id="posts"></section>
+    <section class="section-block">
+        <div class="wrap">
+            <div class="dispatch-grid" id="posts"></div>
+        </div>
+    </section>
 
-    <footer>
+    <footer class="site-footer">
         <div class="footer-logo">THE <span>IMMORTAL</span> VAULT</div>
         <div class="footer-social" aria-label="Social media">
             <a class="social-icon" href="https://www.facebook.com/theimmortalvault/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
@@ -174,27 +106,23 @@
             <a class="social-icon" href="https://www.youtube.com/@TheImmortalVault" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
         </div>
         <div class="footer-right">
-            <div class="footer-email">inquiries@theimmortalvault.com</div>
+            <a href="mailto:inquiries@theimmortalvault.com" class="footer-email">inquiries@theimmortalvault.com</a>
             <a class="footer-link" href="/privacy-policy">Privacy Policy</a>
             <div class="footer-copy">&copy; 2026 — All Works Reserved</div>
         </div>
     </footer>
 
-    <script>
-        const btn = document.getElementById('hamburger');
-        const menu = document.getElementById('mobile-menu');
-        btn.addEventListener('click', () => { btn.classList.toggle('open'); menu.classList.toggle('open'); });
-        menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { btn.classList.remove('open'); menu.classList.remove('open'); }));
-    </script>
-
     <script type="module">
+        import { initNavigation } from '/assets/site.js';
+        initNavigation();
+
         const PROJECT_ID = 'xeqvf5vl';
         const DATASET    = 'production';
         const API_VER    = '2023-10-01';
 
         const statusEl = document.getElementById('status');
         const postsEl  = document.getElementById('posts');
-        const categoryBtns = document.querySelectorAll('.category-btn');
+        const categoryBtns = document.querySelectorAll('.filter-btn[data-category]');
 
         function buildQuery(category) {
             const filter = category === 'all'
@@ -216,24 +144,23 @@
         const categoryLabels = { films: 'Films', books: 'Books', games: 'Games', 'audio-dramas': 'Audio Dramas' };
         function renderPosts(posts) {
             if (!posts.length) {
-                statusEl.textContent = 'No posts in this category yet.';
-                postsEl.innerHTML = '';
+                statusEl.textContent = '0 Posts';
+                postsEl.innerHTML = `<div class="dispatch-card"><div class="dispatch-card-title">No dispatches in this category yet.</div></div>`;
                 return;
             }
-            statusEl.textContent = `${posts.length} post${posts.length === 1 ? '' : 's'}`;
+            statusEl.textContent = `${posts.length} Post${posts.length === 1 ? '' : 's'}`;
             const fmt = d => d ? new Date(d).toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' }) : '';
             postsEl.innerHTML = posts.map(p => {
                 const catLabel = p.category ? (categoryLabels[p.category] || p.category) : '';
                 const dateLine = catLabel ? `${catLabel} · ${fmt(p.publishedAt)}` : fmt(p.publishedAt);
                 return `
-                <a class="post-card" href="/dispatch-post?slug=${encodeURIComponent(p.slug)}">
+                <a class="dispatch-card" href="/dispatch-post?slug=${encodeURIComponent(p.slug)}">
                     ${p.coverImageUrl ? `<div class="post-card-image"><img src="${p.coverImageUrl}" alt="${p.title || 'Post image'}" loading="lazy"></div>` : ''}
-                    <div class="post-date">${dateLine}</div>
-                    <h2 class="post-title">${p.title || 'Untitled post'}</h2>
-                    <p class="post-excerpt">${(p.excerpt || '').substring(0, 160)}${p.excerpt && p.excerpt.length > 160 ? '…' : ''}</p>
-                    <div class="post-read">Read →</div>
-                </a>
-            `;
+                    <div class="dispatch-card-date">${dateLine}</div>
+                    <h2 class="dispatch-card-title">${p.title || 'Untitled post'}</h2>
+                    <p class="dispatch-card-excerpt">${(p.excerpt || '').substring(0, 160)}${p.excerpt && p.excerpt.length > 160 ? '…' : ''}</p>
+                    <div class="dispatch-card-read">Read Dispatch &rarr;</div>
+                </a>`;
             }).join('');
         }
 
@@ -243,11 +170,10 @@
             try {
                 const res = await fetch(url);
                 const data = await res.json();
-                const posts = data.result || [];
-                renderPosts(posts);
+                renderPosts(data.result || []);
             } catch (err) {
                 console.error('Sanity error:', err);
-                statusEl.textContent = 'Unable to load posts.';
+                statusEl.textContent = 'Unable to load';
             }
         }
 

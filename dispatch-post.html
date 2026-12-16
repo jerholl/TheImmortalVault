@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Creature Feature Lab Post - The Immortal Vault</title>
+    <title>Creature Feature Lab Post — The Immortal Vault</title>
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1MSCZ5M4Z4"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
@@ -11,104 +11,33 @@
         gtag('js', new Date());
         gtag('config', 'G-1MSCZ5M4Z4');
     </script>
-    <meta name="description" content="Read the latest Creature Feature Lab post from The Immortal Vault.">
+    <meta name="description" content="Read a Creature Feature Lab dispatch from The Immortal Vault.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://theimmortalvault.com/dispatch-post">
     <link rel="alternate" type="application/rss+xml" title="Creature Feature Lab RSS" href="https://theimmortalvault.com/feed.xml">
-    <meta name="theme-color" content="#060606">
-    <meta property="og:site_name" content="The Immortal Vault">
-    <meta property="og:type" content="article">
-    <meta property="og:title" content="Creature Feature Lab Post - The Immortal Vault">
-    <meta property="og:description" content="A Creature Feature Lab story from The Immortal Vault.">
-    <meta property="og:url" content="https://theimmortalvault.com/dispatch-post">
-    <meta property="og:image" content="https://theimmortalvault.com/Story.png">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Creature Feature Lab Post - The Immortal Vault">
-    <meta name="twitter:description" content="A Creature Feature Lab story from The Immortal Vault.">
-    <meta name="twitter:image" content="https://theimmortalvault.com/Story.png">
-    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+    <meta name="theme-color" content="#050807">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Share+Tech+Mono&family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/styles.css">
     <style>
-        :root {
-            --black: #060606;
-            --dark: #0c0c0c;
-            --surface: #111;
-            --border: #1c1c1c;
-            --red: #8b0000;
-            --red2: #a31515;
-            --text: #d8d4ce;
-            --muted: #4a4a4a;
-            --mono: "Share Tech Mono", monospace;
-            --serif: "DM Serif Display", serif;
-            --sans: "Inter", sans-serif;
-        }
-
-        * { box-sizing: border-box; margin: 0; padding: 0; }
-        body {
-            background: var(--black);
-            color: var(--text);
-            font-family: var(--sans);
-            line-height: 1.8;
-        }
-        nav {
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-            height: 64px;
-            padding: 0 40px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            border-bottom: 1px solid var(--border);
-            background: var(--black);
-        }
-        .nav-logo {
-            color: var(--text);
-            text-decoration: none;
-            text-transform: uppercase;
-            font-family: var(--mono);
-            letter-spacing: 3px;
-            font-size: 0.75rem;
-        }
-        .back-link {
-            color: var(--muted);
-            text-decoration: none;
-            font-family: "Montserrat", var(--sans);
-            font-size: 0.58rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 1.5px;
-        }
-        .back-link:hover { color: var(--text); }
-
-        main {
-            max-width: 860px;
+        .article-wrap {
+            max-width: 820px;
             margin: 0 auto;
-            padding: 60px 26px 90px;
+            padding: clamp(48px, 6vw, 80px) var(--pad-x);
+            position: relative;
+            z-index: 1;
         }
-        .post-date {
-            color: var(--red2);
-            font-family: var(--mono);
-            font-size: 0.54rem;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-            margin-bottom: 16px;
-        }
-        h1 {
-            font-family: var(--serif);
-            font-size: clamp(2rem, 5vw, 3.4rem);
-            line-height: 1.15;
-            margin-bottom: 18px;
-        }
-        .excerpt {
-            color: var(--muted);
-            font-size: 0.95rem;
-            margin-bottom: 34px;
+        .post-title-main {
+            font-family: var(--display);
+            font-size: clamp(2.4rem, 5.5vw, 4.2rem);
+            line-height: 0.96;
+            color: #fff;
+            margin: 14px 0 20px;
         }
         .post-cover {
             width: 100%;
             margin: 0 0 28px;
             border: 1px solid var(--border);
-            background: var(--dark);
+            background: var(--bg-elevated);
             overflow: hidden;
         }
         .post-cover img {
@@ -116,63 +45,65 @@
             height: auto;
             display: block;
             object-fit: cover;
-            max-height: 560px;
+            max-height: 540px;
         }
-        .body p {
-            margin-bottom: 18px;
+        .post-excerpt-lead {
+            font-family: var(--serif);
+            font-size: 1.2rem;
             color: var(--text);
+            margin-bottom: 28px;
         }
-        .status {
-            font-family: var(--mono);
-            color: var(--muted);
-            font-size: 0.58rem;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-        }
-        footer {
-            border-top: 1px solid var(--border);
-            padding: 24px 40px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 12px;
-        }
-        .footer-logo { font-family: var(--mono); font-size: 0.7rem; letter-spacing: 4px; color: var(--muted); text-transform: uppercase; }
-        .footer-logo span { color: var(--red); }
-        .footer-copy { font-family: var(--mono); font-size: 0.55rem; letter-spacing: 2px; color: var(--muted); text-transform: uppercase; }
-        .footer-social { display: flex; align-items: center; gap: 8px; }
-        .social-icon { width: 40px; height: 40px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--red2); background: rgba(163,21,21,0.2); color: #f3eee8; text-decoration: none; transition: all 0.2s; }
-        .social-icon svg { width: 18px; height: 18px; fill: currentColor; }
-        .social-icon:hover { color: #fff; border-color: #d32626; background: rgba(163,21,21,0.45); transform: translateY(-1px); }
-        .footer-right { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; justify-content: flex-end; }
-        .footer-email { font-family: var(--mono); font-size: 0.52rem; letter-spacing: 2px; color: var(--muted); text-transform: uppercase; }
-        .footer-link { font-family: var(--mono); font-size: 0.52rem; letter-spacing: 2px; color: var(--muted); text-transform: uppercase; text-decoration: none; border-bottom: 1px solid transparent; transition: all 0.2s; }
-        .footer-link:hover { color: #fff; border-color: var(--red2); }
-        @media (max-width: 900px) {
-            nav, footer { padding-left: 22px; padding-right: 22px; }
-            footer { flex-direction: column; text-align: center; }
-            .footer-right { justify-content: center; }
+        .post-body p {
+            margin-bottom: 18px;
+            color: var(--text-soft);
+            font-size: 0.98rem;
+            line-height: 1.85;
         }
     </style>
 </head>
 <body>
-    <nav>
-        <a href="/" class="nav-logo">The Immortal Vault</a>
-        <a href="/dispatch" class="back-link">Back to Creature Feature Lab</a>
+
+    <nav class="site-nav">
+        <a href="/" class="nav-logo">THE IMMORTAL VAULT</a>
+        <ul class="nav-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="/slate">Active Slate</a></li>
+            <li><a href="/archive">Archive</a></li>
+            <li><a href="/dispatch" class="active">Dispatches</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/contact" class="nav-cta">Contact</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="Toggle Menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
     </nav>
-    <main>
-        <p class="status" id="status">Loading post...</p>
+
+    <div class="mobile-menu" id="mobile-menu">
+        <a href="/">Home</a>
+        <a href="/slate">Active Slate</a>
+        <a href="/archive">Archive</a>
+        <a href="/dispatch" class="active">Dispatches</a>
+        <a href="/about">About</a>
+        <a href="/contact">Contact</a>
+    </div>
+
+    <main class="article-wrap">
+        <div style="margin-bottom: 28px;">
+            <a href="/dispatch" class="btn">&larr; Back to Dispatches</a>
+        </div>
+        <p class="eyebrow" id="status">Loading post...</p>
         <article id="post" hidden>
-            <p class="post-date" id="post-date"></p>
-            <h1 id="post-title"></h1>
+            <p class="eyebrow" id="post-date"></p>
+            <h1 class="post-title-main" id="post-title"></h1>
             <figure class="post-cover" id="post-cover" hidden>
                 <img id="post-cover-img" alt="Post cover image">
             </figure>
-            <p class="excerpt" id="post-excerpt"></p>
-            <div class="body" id="post-body"></div>
+            <p class="post-excerpt-lead" id="post-excerpt"></p>
+            <div class="post-body" id="post-body"></div>
         </article>
     </main>
-    <footer>
+
+    <footer class="site-footer">
         <div class="footer-logo">THE <span>IMMORTAL</span> VAULT</div>
         <div class="footer-social" aria-label="Social media">
             <a class="social-icon" href="https://www.facebook.com/theimmortalvault/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
@@ -181,13 +112,16 @@
             <a class="social-icon" href="https://www.youtube.com/@TheImmortalVault" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
         </div>
         <div class="footer-right">
-            <div class="footer-email">inquiries@theimmortalvault.com</div>
+            <a href="mailto:inquiries@theimmortalvault.com" class="footer-email">inquiries@theimmortalvault.com</a>
             <a class="footer-link" href="/privacy-policy">Privacy Policy</a>
             <div class="footer-copy">&copy; 2026 — All Works Reserved</div>
         </div>
     </footer>
 
     <script type="module">
+        import { initNavigation } from '/assets/site.js';
+        initNavigation();
+
         const SANITY_PROJECT_ID = "xeqvf5vl";
         const SANITY_DATASET = "production";
         const SANITY_API_VERSION = "2023-10-01";
@@ -214,8 +148,6 @@
 
         if (!slug) {
             statusEl.textContent = "Missing post slug.";
-        } else if (SANITY_PROJECT_ID === "yourProjectId") {
-            statusEl.textContent = "Set SANITY_PROJECT_ID in dispatch pages to load posts.";
         } else {
             const query = `*[_type == "post" && slug.current == "${slug}"][0]{title, publishedAt, excerpt, body, "coverImageUrl": coverImage.asset->url}`;
             const url = `https://${SANITY_PROJECT_ID}.api.sanity.io/v${SANITY_API_VERSION}/data/query/${SANITY_DATASET}?query=${encodeURIComponent(query)}`;
@@ -228,8 +160,7 @@
                         statusEl.textContent = "Post not found.";
                         return;
                     }
-
-                    document.title = `${post.title || "Creature Feature Lab Post"} - The Immortal Vault`;
+                    document.title = `${post.title || "Creature Feature Lab Post"} — The Immortal Vault`;
                     postDateEl.textContent = new Date(post.publishedAt).toLocaleDateString(undefined, {
                         year: "numeric",
                         month: "short",
@@ -249,7 +180,7 @@
                     postEl.hidden = false;
                 })
                 .catch(() => {
-                    statusEl.textContent = "Unable to load post. Check your Sanity project settings.";
+                    statusEl.textContent = "Unable to load post.";
                 });
         }
     </script>

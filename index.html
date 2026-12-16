@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Immortal Vault — Official Archive</title>
+    <title>The Immortal Vault — Independent Production House</title>
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1MSCZ5M4Z4"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
@@ -11,1056 +11,406 @@
         gtag('js', new Date());
         gtag('config', 'G-1MSCZ5M4Z4');
     </script>
-    <meta name="description" content="The Immortal Vault is the official archive of horror creator Jeremy Hollenbeck, featuring films, novels, short films, and audio dramas.">
+    <meta name="description" content="The Immortal Vault is an independent production house led by Jeremy Hollenbeck—developing narrative films, documentary co-productions, true crime podcasts, audio dramas, and original fiction.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://theimmortalvault.com/">
     <link rel="alternate" type="application/rss+xml" title="Creature Feature Lab RSS" href="https://theimmortalvault.com/feed.xml">
-    <meta name="theme-color" content="#060606">
+    <meta name="theme-color" content="#050807">
     <meta property="og:site_name" content="The Immortal Vault">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="The Immortal Vault">
-    <meta property="og:description" content="Enter The Immortal Vault: horror films, original novels, short films, and audio dramas by Jeremy Hollenbeck.">
+    <meta property="og:title" content="The Immortal Vault — Independent Production House">
+    <meta property="og:description" content="Film, documentary co-productions, true crime audio, horror audio dramas, and original genre fiction.">
     <meta property="og:url" content="https://theimmortalvault.com/">
-    <meta property="og:image" content="https://theimmortalvault.com/SedonaPoster.png">
+    <meta property="og:image" content="https://theimmortalvault.com/CulburnPoster.png">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="The Immortal Vault">
-    <meta name="twitter:description" content="Horror films, original novels, short films, and audio dramas.">
-    <meta name="twitter:image" content="https://theimmortalvault.com/SedonaPoster.png">
-    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Share+Tech+Mono&family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --black:   #060606;
-            --dark:    #0a0a0c;
-            --surface: #111114;
-            --border:  #18181c;
-            --red:     #8b0000;
-            --red2:    #d32626;
-            --cyan:    #38bdf8;
-            --green:   #22c55e;
-            --yellow:  #eab308;
-            --text:    #f0ece5;
-            --muted:   #66666d;
-            --display: 'Bebas Neue', sans-serif;
-            --mono:    'Share Tech Mono', monospace;
-            --serif:   'DM Serif Display', serif;
-            --sans:    'Inter', sans-serif;
-        }
-
-        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-        html { scroll-behavior: smooth; }
-
-        body {
-            background: var(--black);
-            color: var(--text);
-            font-family: var(--sans);
-            font-weight: 300;
-            line-height: 1.6;
-            overflow-x: hidden;
-        }
-
-        /* ── Nav ── */
-        nav {
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-            height: 64px;
-            padding: 0 60px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            background: var(--black);
-            border-bottom: 1px solid var(--border);
-        }
-
-        .nav-logo {
-            font-family: var(--mono);
-            font-size: 0.85rem;
-            letter-spacing: 4px;
-            text-transform: uppercase;
-            text-decoration: none;
-            color: var(--text);
-            white-space: nowrap;
-        }
-
-        .nav-logo::after {
-            content: "_";
-            color: var(--red2);
-            animation: blink 1.2s step-end infinite;
-        }
-
-        @keyframes blink {
-            0%, 100% { opacity: 1; }
-            50%       { opacity: 0; }
-        }
-
-        .nav-links {
-            display: flex;
-            gap: 28px;
-            list-style: none;
-        }
-
-        .nav-links a {
-            text-decoration: none;
-            color: #b5b1aa;
-            font-family: var(--mono);
-            font-size: 0.6rem;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            transition: color 0.2s;
-            white-space: nowrap;
-        }
-
-        .nav-links a::before { content: "/ "; color: var(--red2); opacity: 0; transition: opacity 0.2s; }
-        .nav-links a:hover, .nav-links a.active { color: #fff; }
-        .nav-links a:hover::before, .nav-links a.active::before { opacity: 1; }
-
-        .hamburger { display: none; flex-direction: column; gap: 5px; background: none; border: none; cursor: pointer; padding: 4px; flex-shrink: 0; }
-        .hamburger span { display: block; width: 20px; height: 1px; background: var(--text); transition: all 0.3s; }
-        .hamburger.open span:nth-child(1) { transform: translateY(6px) rotate(45deg); background: var(--red2); }
-        .hamburger.open span:nth-child(2) { opacity: 0; }
-        .hamburger.open span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); background: var(--red2); }
-
-        .mobile-menu {
-            position: fixed; inset: 0;
-            background: var(--black);
-            z-index: 999;
-            display: flex; flex-direction: column;
-            align-items: center; justify-content: center;
-            gap: 32px;
-            max-height: 0; overflow: hidden;
-            transition: max-height 0.4s ease;
-        }
-        .mobile-menu.open { max-height: 100vh; }
-        .mobile-menu a {
-            font-family: var(--mono);
-            font-size: 1.1rem;
-            letter-spacing: 4px;
-            text-transform: uppercase;
-            text-decoration: none;
-            color: var(--muted);
-            transition: color 0.2s;
-        }
-        .mobile-menu a:hover { color: var(--red2); }
-
-        /* ── Hero: Minimalist Graphic Aesthetic ── */
-        .hero {
-            position: relative;
-            min-height: calc(100vh - 64px);
-            padding: 80px 60px 70px;
-            display: flex;
-            flex-direction: column;
-            justify-content: flex-end;
-            border-bottom: 1px solid var(--border);
-            overflow: hidden;
-            background: #050507;
-        }
-
-        /* Minimalist Graphic Element Inspired by Sedona / Poster Art */
-        .hero-graphic {
-            position: absolute;
-            inset: 0;
-            pointer-events: none;
-            z-index: 1;
-        }
-
-        .hero-sun {
-            position: absolute;
-            width: clamp(300px, 46vw, 600px);
-            height: clamp(300px, 46vw, 600px);
-            border-radius: 50%;
-            background: radial-gradient(circle at 50% 50%, #d32626 0%, #991b1b 65%, #450a0a 100%);
-            top: 48%;
-            right: 8%;
-            transform: translateY(-50%);
-            box-shadow: 0 0 120px rgba(211, 38, 38, 0.28);
-            opacity: 0.95;
-            animation: pulseSun 8s ease-in-out infinite alternate;
-        }
-
-        @keyframes pulseSun {
-            0% { transform: translateY(-50%) scale(1); filter: drop-shadow(0 0 30px rgba(211,38,38,0.2)); }
-            100% { transform: translateY(-50%) scale(1.03); filter: drop-shadow(0 0 60px rgba(211,38,38,0.4)); }
-        }
-
-        .hero-horizon {
-            position: absolute;
-            bottom: 0; left: 0; right: 0;
-            height: 32%;
-            background: linear-gradient(to top, #050507 80%, rgba(5,5,7,0.85) 100%);
-            border-top: 1px solid rgba(255, 255, 255, 0.05);
-            z-index: 2;
-        }
-
-        .hero-content {
-            position: relative;
-            z-index: 3;
-            max-width: 850px;
-        }
-
-        .hero-tag {
-            font-family: var(--mono);
-            font-size: 0.65rem;
-            letter-spacing: 5px;
-            text-transform: uppercase;
-            color: var(--red2);
-            margin-bottom: 16px;
-            opacity: 0;
-            animation: fadeUp 0.8s ease 0.2s forwards;
-        }
-
-        .hero-title {
-            font-family: var(--display);
-            font-size: clamp(4.5rem, 11vw, 9.5rem);
-            line-height: 0.92;
-            letter-spacing: 2px;
-            color: #fff;
-            text-transform: uppercase;
-            opacity: 0;
-            animation: fadeUp 0.8s ease 0.4s forwards;
-        }
-        .hero-title em {
-            font-style: normal;
-            color: var(--red2);
-        }
-
-        .hero-sub {
-            font-family: var(--mono);
-            font-size: 0.72rem;
-            letter-spacing: 3px;
-            color: #d1cdc7;
-            text-transform: uppercase;
-            margin-top: 24px;
-            line-height: 1.8;
-            opacity: 0;
-            animation: fadeUp 0.8s ease 0.6s forwards;
-        }
-
-        .hero-author {
-            font-family: var(--mono);
-            font-size: 0.58rem;
-            letter-spacing: 3px;
-            color: var(--muted);
-            text-transform: uppercase;
-            margin-top: 8px;
-            opacity: 0;
-            animation: fadeUp 0.8s ease 0.7s forwards;
-        }
-
-        .hero-actions {
-            display: flex;
-            gap: 16px;
-            margin-top: 32px;
-            opacity: 0;
-            animation: fadeUp 0.8s ease 0.8s forwards;
-        }
-
-        .hero-btn {
-            font-family: var(--mono);
-            font-size: 0.6rem;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-            text-decoration: none;
-            padding: 13px 26px;
-            transition: all 0.25s ease;
-            white-space: nowrap;
-        }
-        .hero-btn.primary {
-            background: var(--red2);
-            color: #fff;
-            border: 1px solid var(--red2);
-        }
-        .hero-btn.primary:hover {
-            background: #b91c1c;
-            box-shadow: 0 0 25px rgba(211,38,38,0.5);
-            transform: translateY(-2px);
-        }
-        .hero-btn.ghost {
-            background: rgba(255,255,255,0.03);
-            color: var(--text);
-            border: 1px solid var(--border);
-        }
-        .hero-btn.ghost:hover {
-            border-color: #fff;
-            color: #fff;
-            background: rgba(255,255,255,0.08);
-            transform: translateY(-2px);
-        }
-
-        .hero-scroll {
-            position: absolute;
-            bottom: 70px;
-            right: 60px;
-            z-index: 3;
-            font-family: var(--mono);
-            font-size: 0.52rem;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-            color: var(--muted);
-            writing-mode: vertical-rl;
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            opacity: 0;
-            animation: fadeUp 0.8s ease 1s forwards;
-        }
-
-        .hero-scroll::after {
-            content: "";
-            display: block;
-            width: 1px;
-            height: 44px;
-            background: var(--muted);
-        }
-
-        @keyframes fadeUp {
-            from { opacity: 0; transform: translateY(18px); }
-            to   { opacity: 1; transform: translateY(0); }
-        }
-
-        /* ── Minimalist Gateway Panels (01 Films / 02 Shorts / 03 Novels / 04 Audio) ── */
-        .vault-panels {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            min-height: 520px;
-            border-bottom: 1px solid var(--border);
-            background: var(--black);
-        }
-
-        .vault-panel {
-            position: relative;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            padding: 44px 32px 40px;
-            text-decoration: none;
-            color: var(--text);
-            border-right: 1px solid var(--border);
-            background: #08080a;
-            overflow: hidden;
-            transition: background 0.35s ease, border-color 0.35s ease;
-        }
-        .vault-panel:last-child { border-right: none; }
-
-        /* Accent top line on hover */
-        .vault-panel::before {
-            content: "";
-            position: absolute;
-            top: 0; left: 0; right: 0;
-            height: 3px;
-            transform: scaleX(0);
-            transform-origin: left;
-            transition: transform 0.35s ease;
-            z-index: 4;
-        }
-        .vault-panel:nth-child(1)::before { background: var(--red2); }
-        .vault-panel:nth-child(2)::before { background: var(--cyan); }
-        .vault-panel:nth-child(3)::before { background: var(--green); }
-        .vault-panel:nth-child(4)::before { background: var(--yellow); }
-
-        .vault-panel:hover::before { transform: scaleX(1); }
-
-        /* Subtle ambient poster art in background */
-        .panel-artwork {
-            position: absolute;
-            right: -20px;
-            bottom: -20px;
-            width: 70%;
-            aspect-ratio: 2 / 3;
-            opacity: 0.18;
-            filter: grayscale(40%) contrast(1.1);
-            transform: rotate(-3deg) scale(0.95);
-            transition: opacity 0.4s ease, transform 0.4s ease, filter 0.4s ease;
-            pointer-events: none;
-            z-index: 1;
-        }
-        .panel-artwork img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            display: block;
-        }
-        .vault-panel:hover .panel-artwork {
-            opacity: 0.38;
-            filter: grayscale(0%) contrast(1.15);
-            transform: rotate(0deg) scale(1.02);
-        }
-
-        .panel-header {
-            position: relative;
-            z-index: 2;
-        }
-        .panel-num {
-            font-family: var(--mono);
-            font-size: 0.65rem;
-            letter-spacing: 4px;
-            text-transform: uppercase;
-            color: var(--muted);
-            margin-bottom: 12px;
-            transition: color 0.25s;
-        }
-        .vault-panel:nth-child(1):hover .panel-num { color: var(--red2); }
-        .vault-panel:nth-child(2):hover .panel-num { color: var(--cyan); }
-        .vault-panel:nth-child(3):hover .panel-num { color: var(--green); }
-        .vault-panel:nth-child(4):hover .panel-num { color: var(--yellow); }
-
-        .panel-title {
-            font-family: var(--display);
-            font-size: clamp(2.4rem, 4vw, 3.4rem);
-            line-height: 0.95;
-            letter-spacing: 1px;
-            color: #fff;
-            text-transform: uppercase;
-        }
-
-        .panel-footer {
-            position: relative;
-            z-index: 2;
-            margin-top: 48px;
-        }
-
-        .panel-desc {
-            font-size: 0.8rem;
-            color: #9c9a94;
-            line-height: 1.6;
-            margin-bottom: 24px;
-        }
-
-        .panel-cta {
-            font-family: var(--mono);
-            font-size: 0.58rem;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            color: var(--text);
-            transition: color 0.25s, transform 0.25s;
-        }
-        .panel-cta-line {
-            width: 20px;
-            height: 1px;
-            background: var(--muted);
-            transition: width 0.25s, background 0.25s;
-        }
-        .vault-panel:hover .panel-cta-line { width: 36px; }
-        .vault-panel:nth-child(1):hover .panel-cta-line { background: var(--red2); }
-        .vault-panel:nth-child(2):hover .panel-cta-line { background: var(--cyan); }
-        .vault-panel:nth-child(3):hover .panel-cta-line { background: var(--green); }
-        .vault-panel:nth-child(4):hover .panel-cta-line { background: var(--yellow); }
-
-        /* ── 05 // Latest Shorts Section (The Brute, Date Night, Mimic, Rustle) ── */
-        .new-films-section {
-            padding: 80px 60px;
-            background: var(--black);
-            border-bottom: 1px solid var(--border);
-        }
-
-        .new-films-header {
-            display: flex;
-            align-items: flex-end;
-            justify-content: space-between;
-            margin-bottom: 36px;
-            border-bottom: 1px solid var(--border);
-            padding-bottom: 20px;
-        }
-
-        .new-films-heading {
-            display: flex;
-            align-items: baseline;
-            gap: 16px;
-        }
-        .new-films-num {
-            font-family: var(--mono);
-            font-size: 0.65rem;
-            letter-spacing: 3px;
-            color: var(--red2);
-        }
-        .new-films-title {
-            font-family: var(--display);
-            font-size: clamp(2.4rem, 5vw, 3.8rem);
-            line-height: 1;
-            letter-spacing: 1px;
-            color: #fff;
-        }
-        .new-films-title em {
-            font-style: normal;
-            color: var(--red2);
-        }
-
-        .new-films-all {
-            font-family: var(--mono);
-            font-size: 0.58rem;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-            text-decoration: none;
-            color: var(--red2);
-            border: 1px solid var(--border);
-            padding: 10px 18px;
-            transition: all 0.25s ease;
-        }
-        .new-films-all:hover {
-            color: #fff;
-            border-color: var(--red2);
-            background: rgba(211, 38, 38, 0.15);
-        }
-
-        .new-films-grid {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 24px;
-        }
-
-        .new-film-card {
-            background: var(--dark);
-            border: 1px solid var(--border);
-            text-decoration: none;
-            color: var(--text);
-            display: flex;
-            flex-direction: column;
-            overflow: hidden;
-            position: relative;
-            transition: border-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
-        }
-        .new-film-card:hover {
-            border-color: var(--red2);
-            transform: translateY(-6px);
-            box-shadow: 0 16px 36px rgba(0,0,0,0.85);
-        }
-
-        .new-film-card::before {
-            content: "";
-            position: absolute;
-            top: 0; left: 0; right: 0;
-            height: 2px;
-            background: var(--red2);
-            transform: scaleX(0);
-            transform-origin: left;
-            transition: transform 0.3s ease;
-            z-index: 3;
-        }
-        .new-film-card:hover::before { transform: scaleX(1); }
-
-        .new-film-img {
-            position: relative;
-            width: 100%;
-            aspect-ratio: 2 / 3;
-            background: #040404;
-            overflow: hidden;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-        .new-film-img .poster-blur {
-            position: absolute;
-            inset: -14px;
-            background-size: cover;
-            background-position: center;
-            filter: blur(22px) brightness(0.3) saturate(1.25);
-            transform: scale(1.15);
-            opacity: 0.9;
-            pointer-events: none;
-            z-index: 1;
-        }
-        .new-film-img img {
-            position: relative;
-            z-index: 2;
-            width: 100%;
-            height: 100%;
-            object-fit: contain;
-            display: block;
-            filter: grayscale(10%);
-            transition: transform 0.4s ease, filter 0.4s ease;
-        }
-        .new-film-card:hover .new-film-img img {
-            transform: scale(1.03);
-            filter: grayscale(0%);
-        }
-
-        .new-film-body {
-            padding: 20px 18px 22px;
-            display: flex;
-            flex-direction: column;
-            gap: 6px;
-            background: var(--dark);
-            border-top: 1px solid var(--border);
-            flex: 1;
-        }
-        .new-film-tag {
-            font-family: var(--mono);
-            font-size: 0.5rem;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-            color: var(--red2);
-        }
-        .new-film-title {
-            font-family: var(--display);
-            font-size: 1.4rem;
-            line-height: 1.1;
-            letter-spacing: 0.5px;
-            color: var(--text);
-            transition: color 0.2s;
-        }
-        .new-film-card:hover .new-film-title { color: #fff; }
-        .new-film-meta {
-            font-family: var(--mono);
-            font-size: 0.52rem;
-            letter-spacing: 2px;
-            color: var(--muted);
-            margin-top: auto;
-            padding-top: 6px;
-        }
-
-/* ── 06 // Dispatch / Blog Section ── */
-        .dispatch-section {
-            padding: 80px 60px;
-            background: var(--surface);
-            border-bottom: 1px solid var(--border);
-        }
-
-        .dispatch-header {
-            display: flex;
-            align-items: flex-end;
-            justify-content: space-between;
-            margin-bottom: 36px;
-            border-bottom: 1px solid var(--border);
-            padding-bottom: 20px;
-        }
-
-        .dispatch-heading {
-            display: flex;
-            align-items: baseline;
-            gap: 16px;
-        }
-        .dispatch-num {
-            font-family: var(--mono);
-            font-size: 0.65rem;
-            letter-spacing: 3px;
-            color: var(--red2);
-        }
-        .dispatch-title {
-            font-family: var(--display);
-            font-size: clamp(2.4rem, 5vw, 3.8rem);
-            line-height: 1;
-            letter-spacing: 1px;
-            color: #fff;
-        }
-        .dispatch-title em { font-style: normal; color: var(--red2); }
-
-        .dispatch-all {
-            font-family: var(--mono);
-            font-size: 0.58rem;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-            text-decoration: none;
-            color: var(--red2);
-            border: 1px solid var(--border);
-            padding: 10px 18px;
-            transition: all 0.25s ease;
-        }
-        .dispatch-all:hover {
-            color: #fff;
-            border-color: var(--red2);
-            background: rgba(211, 38, 38, 0.15);
-        }
-
-        .dispatch-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 20px;
-        }
-
-        .dispatch-card {
-            background: #09090c;
-            border: 1px solid var(--border);
-            padding: 32px 28px;
-            text-decoration: none;
-            color: var(--text);
-            display: flex;
-            flex-direction: column;
-            gap: 12px;
-            transition: border-color 0.3s ease, transform 0.3s ease;
-            position: relative;
-        }
-        .dispatch-card:hover {
-            border-color: var(--red2);
-            transform: translateY(-4px);
-        }
-
-        .dispatch-card-date {
-            font-family: var(--mono);
-            font-size: 0.52rem;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-            color: var(--red2);
-        }
-        .dispatch-card-title {
-            font-family: var(--display);
-            font-size: 1.5rem;
-            line-height: 1.15;
-            letter-spacing: 0.5px;
-            color: #fff;
-        }
-        .dispatch-card-excerpt {
-            font-size: 0.82rem;
-            color: #9c9a94;
-            line-height: 1.6;
-            flex: 1;
-        }
-        .dispatch-card-read {
-            font-family: var(--mono);
-            font-size: 0.52rem;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-            color: var(--muted);
-            margin-top: 8px;
-            transition: color 0.2s;
-        }
-        .dispatch-card:hover .dispatch-card-read { color: var(--red2); }
-
-        /* ── Contact ── */
-        .contact-section {
-            padding: 100px 60px;
-            text-align: center;
-            background: var(--black);
-            border-bottom: 1px solid var(--border);
-        }
-
-        .contact-label {
-            font-family: var(--mono);
-            font-size: 0.62rem;
-            letter-spacing: 4px;
-            text-transform: uppercase;
-            color: var(--red2);
-            margin-bottom: 12px;
-        }
-
-        .contact-headline {
-            font-family: var(--display);
-            font-size: clamp(3rem, 7vw, 5.5rem);
-            line-height: 1;
-            letter-spacing: 1px;
-            color: #fff;
-            margin-bottom: 12px;
-        }
-        .contact-headline em { font-style: normal; color: var(--red2); }
-
-        .contact-sub {
-            font-family: var(--mono);
-            font-size: 0.65rem;
-            letter-spacing: 2px;
-            color: #9c9a94;
-            margin-bottom: 36px;
-        }
-
-        .contact-email {
-            display: inline-block;
-            font-family: var(--display);
-            font-size: clamp(1.8rem, 4vw, 3.2rem);
-            letter-spacing: 2px;
-            color: #fff;
-            text-decoration: none;
-            transition: color 0.2s;
-            margin-bottom: 36px;
-        }
-        .contact-email:hover { color: var(--red2); }
-
-        .contact-btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 12px;
-            font-family: var(--mono);
-            font-size: 0.62rem;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-            text-decoration: none;
-            color: #fff;
-            border: 1px solid var(--red2);
-            background: rgba(211, 38, 38, 0.2);
-            padding: 14px 32px;
-            transition: all 0.25s ease;
-        }
-        .contact-btn:hover {
-            border-color: #ef4444;
-            background: var(--red2);
-            box-shadow: 0 0 25px rgba(211, 38, 38, 0.45);
-            transform: translateY(-2px);
-        }
-
-        /* ── Footer ── */
-        footer {
-            padding: 28px 60px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            background: var(--black);
-        }
-
-        .footer-logo {
-            font-family: var(--mono);
-            font-size: 0.7rem;
-            letter-spacing: 4px;
-            color: var(--muted);
-            text-transform: uppercase;
-        }
-        .footer-logo span { color: var(--red2); }
-
-        .footer-social { display: flex; align-items: center; gap: 8px; }
-        .social-icon svg { width: 18px; height: 18px; fill: currentColor; }
-        .social-icon {
-            width: 40px; height: 40px;
-            display: inline-flex; align-items: center; justify-content: center;
-            border: 1px solid var(--red2); background: rgba(211, 38, 38, 0.15);
-            color: #f3eee8; text-decoration: none; font-family: var(--mono);
-            font-size: 1rem; font-weight: 600; letter-spacing: 1px; transition: all 0.2s;
-        }
-        .social-icon:hover { color: #fff; border-color: #ef4444; background: rgba(211, 38, 38, 0.4); transform: translateY(-1px); }
-
-        .footer-right {
-            display: flex;
-            align-items: center;
-            gap: 14px;
-            flex-wrap: wrap;
-            justify-content: flex-end;
-        }
-        .footer-email {
-            font-family: var(--mono);
-            font-size: 0.52rem;
-            letter-spacing: 2px;
-            color: var(--muted);
-            text-transform: uppercase;
-        }
-        .footer-link {
-            font-family: var(--mono);
-            font-size: 0.52rem;
-            letter-spacing: 2px;
-            color: var(--muted);
-            text-transform: uppercase;
-            text-decoration: none;
-            transition: color 0.2s;
-        }
-        .footer-link:hover { color: #fff; }
-        .footer-copy {
-            font-family: var(--mono);
-            font-size: 0.52rem;
-            letter-spacing: 2px;
-            color: var(--muted);
-        }
-
-        /* ── Responsive ── */
-        @media (max-width: 1100px) {
-            nav { padding: 0 40px; }
-            .hero { padding: 70px 40px 60px; }
-            .vault-panels { grid-template-columns: repeat(2, 1fr); min-height: auto; }
-            .vault-panel { border-bottom: 1px solid var(--border); min-height: 340px; }
-            .vault-panel:nth-child(2) { border-right: none; }
-            .new-films-section, .dispatch-section, .contact-section { padding: 70px 40px; }
-            .new-films-grid { grid-template-columns: repeat(2, 1fr); }
-            .dispatch-grid { grid-template-columns: 1fr; }
-            footer { padding: 28px 40px; }
-        }
-
-        @media (max-width: 768px) {
-            nav { padding: 0 24px; }
-            .nav-links { display: none; }
-            .hamburger { display: flex; }
-            .hero { padding: 60px 24px 50px; min-height: 80vh; }
-            .hero-scroll { display: none; }
-            .hero-sun { width: 260px; height: 260px; top: 38%; right: -20px; }
-            .vault-panels { grid-template-columns: 1fr; }
-            .vault-panel { border-right: none !important; min-height: 260px; padding: 36px 24px; }
-            .new-films-section, .dispatch-section, .contact-section { padding: 60px 24px; }
-            .new-films-header, .dispatch-header { flex-direction: column; align-items: flex-start; gap: 14px; }
-            .new-films-grid { grid-template-columns: 1fr; gap: 18px; }
-            footer { flex-direction: column; gap: 14px; text-align: center; padding: 24px; }
-            .footer-right { justify-content: center; }
-        }
-    </style>
+    <meta name="twitter:title" content="The Immortal Vault — Independent Production House">
+    <meta name="twitter:description" content="Narrative film, documentary co-productions, true crime podcasts, and audio dramas.">
+    <meta name="twitter:image" content="https://theimmortalvault.com/CulburnPoster.png">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Share+Tech+Mono&family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/styles.css">
 </head>
 <body>
 
-    <!-- Main Navigation -->
-    <nav>
+    <nav class="site-nav">
         <a href="/" class="nav-logo">THE IMMORTAL VAULT</a>
         <ul class="nav-links">
             <li><a href="/" class="active">Home</a></li>
-            <li><a href="/films">Films</a></li>
-            <li><a href="/films?filter=short">Short Films</a></li>
-            <li><a href="/narrative-fiction">Novels</a></li>
-            <li><a href="/audio-dramas">Audio Dramas</a></li>
+            <li><a href="/slate">Active Slate</a></li>
+            <li><a href="/archive">Archive</a></li>
+            <li><a href="/dispatch">Dispatches</a></li>
             <li><a href="/about">About</a></li>
-            <li><a href="/contact">Contact</a></li>
+            <li><a href="/contact" class="nav-cta">Contact</a></li>
         </ul>
-        <button class="hamburger" id="hamburger" aria-label="Menu">
+        <button class="hamburger" id="hamburger" aria-label="Toggle Menu" aria-expanded="false">
             <span></span><span></span><span></span>
         </button>
     </nav>
 
-    <!-- Mobile Menu -->
     <div class="mobile-menu" id="mobile-menu">
-        <a href="/">Home</a>
-        <a href="/films">Films</a>
-        <a href="/films?filter=short">Short Films</a>
-        <a href="/narrative-fiction">Novels</a>
-        <a href="/audio-dramas">Audio Dramas</a>
+        <a href="/" class="active">Home</a>
+        <a href="/slate">Active Slate</a>
+        <a href="/archive">Archive</a>
+        <a href="/dispatch">Dispatches</a>
         <a href="/about">About</a>
         <a href="/contact">Contact</a>
     </div>
 
-    <!-- Hero: Minimalist Graphic Aesthetic -->
-    <section class="hero">
-        <div class="hero-graphic" aria-hidden="true">
-            <div class="hero-sun"></div>
-            <div class="hero-horizon"></div>
-        </div>
-        <div class="hero-content">
-            <p class="hero-tag">Original Productions &nbsp;/&nbsp; Film &nbsp;/&nbsp; Novels &nbsp;/&nbsp; Audio</p>
-            <h1 class="hero-title">The <em>Immortal</em><br>Vault</h1>
-            <p class="hero-sub">Stories that endure. &nbsp;Darkness that lingers.</p>
-            <p class="hero-author">Written &amp; Created by Jeremy Hollenbeck</p>
-            <div class="hero-actions">
-                <a href="#gateway" class="hero-btn primary">Explore The Vault</a>
-                <a href="#new-films" class="hero-btn ghost">Latest Shorts</a>
+    <!-- Hero -->
+    <header class="studio-hero">
+        <div class="hero-grid-lines" aria-hidden="true"></div>
+        <div class="hero-orb" aria-hidden="true"></div>
+        <div class="wrap">
+            <div class="hero-layout">
+                <div>
+                    <p class="eyebrow">Independent Production House &nbsp;//&nbsp; Jeremy Hollenbeck</p>
+                    <h1 class="hero-title">The <em>Immortal</em><br>Vault</h1>
+                    <p class="hero-desc">
+                        Original cinema, non-fiction storytelling, and genre audio. Producing narrative shorts, documentary co-productions, true crime series, and horror audio dramas built to linger.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="/slate" class="btn btn-primary">Explore Active Slate</a>
+                        <a href="/archive" class="btn">Browse The Archive</a>
+                    </div>
+                </div>
+
+                <aside class="hero-slate-summary" aria-label="Active works in progress">
+                    <div class="hero-slate-label">
+                        <span>// Active Slate</span>
+                        <span>04 Flagship WIPs</span>
+                    </div>
+                    <ul class="hero-slate-list">
+                        <li>
+                            <a href="/slate#true-crime-podcast">
+                                <span class="hs-num">01</span>
+                                <span>
+                                    <span class="hs-name">Untitled True Crime Podcast</span>
+                                    <span class="hs-meta">Featuring Aimee Gauley &bull; Audio Series</span>
+                                </span>
+                                <span class="hs-arrow">&rarr;</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="/slate#knighthawk-short">
+                                <span class="hs-num">02</span>
+                                <span>
+                                    <span class="hs-name">Untitled Short Film</span>
+                                    <span class="hs-meta">Co-Prod. w/ KnightHawk Studios</span>
+                                </span>
+                                <span class="hs-arrow">&rarr;</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="/slate#wrestling-doc">
+                                <span class="hs-num">03</span>
+                                <span>
+                                    <span class="hs-name">Indie Wrestling Documentary</span>
+                                    <span class="hs-meta">Co-Prod. w/ Steinmetz Pictures</span>
+                                </span>
+                                <span class="hs-arrow">&rarr;</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="/slate#culburn">
+                                <span class="hs-num">04</span>
+                                <span>
+                                    <span class="hs-name">Culburn</span>
+                                    <span class="hs-meta">Horror Audio Drama &bull; Original Series</span>
+                                </span>
+                                <span class="hs-arrow">&rarr;</span>
+                            </a>
+                        </li>
+                    </ul>
+                </aside>
             </div>
         </div>
-        <div class="hero-scroll">Scroll</div>
+    </header>
+
+    <!-- 01 // Active Slate: 4 Flagship WIPs -->
+    <section class="section-block" id="active-slate">
+        <div class="wrap">
+            <div class="section-header">
+                <div class="section-heading-group">
+                    <span class="eyebrow">01 // Current Productions &amp; Co-Productions</span>
+                    <h2 class="section-title">Active <em>Slate</em></h2>
+                    <p class="section-sub">The four flagship works currently in active development and production across audio, narrative film, and documentary.</p>
+                </div>
+                <a href="/slate" class="btn">Full Slate Dossiers &rarr;</a>
+            </div>
+
+            <div class="wip-grid">
+                <!-- WIP 01: True Crime Podcast featuring Aimee Gauley -->
+                <a href="/slate#true-crime-podcast" class="wip-card">
+                    <div class="wip-visual">
+                        <div class="slate-art theme-crime">
+                            <div class="slate-art-top">
+                                <span>WIP // 01</span>
+                                <span>Audio</span>
+                            </div>
+                            <div class="slate-art-icon" aria-hidden="true">
+                                <svg viewBox="0 0 64 64">
+                                    <rect x="24" y="10" width="16" height="28" rx="8"/>
+                                    <path d="M16 30c0 8.8 7.2 16 16 16s16-7.2 16-16"/>
+                                    <line x1="32" y1="46" x2="32" y2="56"/>
+                                    <line x1="22" y1="56" x2="42" y2="56"/>
+                                    <line x1="10" y1="26" x2="10" y2="34"/>
+                                    <line x1="54" y1="26" x2="54" y2="34"/>
+                                </svg>
+                            </div>
+                            <div class="slate-art-bottom">
+                                <div class="slate-art-stamp">True Crime</div>
+                                <div class="slate-art-sub">Feat. Aimee Gauley</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="wip-body">
+                        <div class="wip-top-meta">
+                            <span class="wip-index">01 // True Crime Podcast</span>
+                            <span class="status-pill live">In Development</span>
+                        </div>
+                        <h3 class="wip-title">Untitled True Crime Podcast</h3>
+                        <p class="wip-partner">Featuring Aimee Gauley</p>
+                        <p class="wip-desc">An investigative true crime podcast series featuring Aimee Gauley, produced by The Immortal Vault. Official title, case focus, and premiere schedule to be announced.</p>
+                        <div class="wip-footer">
+                            <span>Podcast Series</span>
+                            <span>Read Dossier &rarr;</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- WIP 02: Short Film Co-Production with KnightHawk Studios -->
+                <a href="/slate#knighthawk-short" class="wip-card">
+                    <div class="wip-visual">
+                        <div class="slate-art theme-film">
+                            <div class="slate-art-top">
+                                <span>WIP // 02</span>
+                                <span>Cinema</span>
+                            </div>
+                            <div class="slate-art-icon" aria-hidden="true">
+                                <svg viewBox="0 0 64 64">
+                                    <rect x="8" y="16" width="48" height="32" rx="2"/>
+                                    <circle cx="32" cy="32" r="8"/>
+                                    <line x1="16" y1="16" x2="16" y2="48"/>
+                                    <line x1="48" y1="16" x2="48" y2="48"/>
+                                    <line x1="8" y1="24" x2="16" y2="24"/>
+                                    <line x1="8" y1="40" x2="16" y2="40"/>
+                                    <line x1="48" y1="24" x2="56" y2="24"/>
+                                    <line x1="48" y1="40" x2="56" y2="40"/>
+                                </svg>
+                            </div>
+                            <div class="slate-art-bottom">
+                                <div class="slate-art-stamp">Short Film</div>
+                                <div class="slate-art-sub">w/ KnightHawk Studios</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="wip-body">
+                        <div class="wip-top-meta">
+                            <span class="wip-index">02 // Narrative Short Film</span>
+                            <span class="status-pill live">Co-Production</span>
+                        </div>
+                        <h3 class="wip-title">Untitled Short Film</h3>
+                        <p class="wip-partner">Co-Producing w/ KnightHawk Studios</p>
+                        <p class="wip-desc">A new short film co-production from The Immortal Vault and KnightHawk Studios—continuing the creative partnership behind The Brute, Date Night, The Mimic, and The Rustle.</p>
+                        <div class="wip-footer">
+                            <span>Short Film</span>
+                            <span>Read Dossier &rarr;</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- WIP 03: Indie Wrestling Documentary with Steinmetz Pictures -->
+                <a href="/slate#wrestling-doc" class="wip-card">
+                    <div class="wip-visual">
+                        <div class="slate-art theme-doc">
+                            <div class="slate-art-top">
+                                <span>WIP // 03</span>
+                                <span>Non-Fiction</span>
+                            </div>
+                            <div class="slate-art-icon" aria-hidden="true">
+                                <svg viewBox="0 0 64 64">
+                                    <polygon points="32,12 56,24 56,46 32,54 8,46 8,24"/>
+                                    <line x1="8" y1="29" x2="56" y2="29"/>
+                                    <line x1="8" y1="36" x2="56" y2="36"/>
+                                    <line x1="32" y1="12" x2="32" y2="54"/>
+                                </svg>
+                            </div>
+                            <div class="slate-art-bottom">
+                                <div class="slate-art-stamp">Indie Wrestling</div>
+                                <div class="slate-art-sub">w/ Steinmetz Pictures</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="wip-body">
+                        <div class="wip-top-meta">
+                            <span class="wip-index">03 // Feature Documentary</span>
+                            <span class="status-pill live">Co-Production</span>
+                        </div>
+                        <h3 class="wip-title">Indie Wrestling Documentary</h3>
+                        <p class="wip-partner">Co-Production w/ Steinmetz Pictures</p>
+                        <p class="wip-desc">A documentary feature examining the grit, sacrifice, and culture of independent professional wrestling, co-produced with Steinmetz Pictures.</p>
+                        <div class="wip-footer">
+                            <span>Documentary</span>
+                            <span>Read Dossier &rarr;</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- WIP 04: Culburn Audio Drama -->
+                <a href="/slate#culburn" class="wip-card">
+                    <div class="wip-visual">
+                        <img src="/CulburnPoster.png" alt="Culburn Audio Drama poster" loading="lazy">
+                    </div>
+                    <div class="wip-body">
+                        <div class="wip-top-meta">
+                            <span class="wip-index">04 // Horror Audio Drama</span>
+                            <span class="status-pill live">In Development</span>
+                        </div>
+                        <h3 class="wip-title">Culburn</h3>
+                        <p class="wip-partner">The Immortal Vault &bull; Audio Series</p>
+                        <p class="wip-desc">When a cynical foster kid travels to a town missing from every map to claim his estranged mother's estate, he discovers he's been lured into a sanctuary run by ancient vampires.</p>
+                        <div class="wip-footer">
+                            <span>Audio Drama</span>
+                            <span>Read Dossier &rarr;</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
     </section>
 
-    <!-- Four Panel Minimalist Gateway -->
-    <div class="vault-panels" id="gateway">
-        <a href="/films" class="vault-panel">
-            <div class="panel-artwork"><img src="SedonaPoster.png" alt="Films"></div>
-            <div class="panel-header">
-                <div class="panel-num">01 // Feature Length</div>
-                <div class="panel-title">Films</div>
+    <!-- 02 // Released Shorts & Collaborations -->
+    <section class="section-block">
+        <div class="wrap">
+            <div class="section-header">
+                <div class="section-heading-group">
+                    <span class="eyebrow">02 // Released Catalog</span>
+                    <h2 class="section-title">Selected <em>Shorts</em></h2>
+                    <p class="section-sub">Recent horror short films produced with KnightHawk Studios—part of 37 archived projects across film, fiction, and audio.</p>
+                </div>
+                <a href="/archive" class="btn">Enter Full Archive &rarr;</a>
             </div>
-            <div class="panel-footer">
-                <div class="panel-desc">Original horror feature films &amp; full-length cinema productions.</div>
-                <div class="panel-cta"><span class="panel-cta-line"></span> Enter Films</div>
-            </div>
-        </a>
-        <a href="/films?filter=short" class="vault-panel">
-            <div class="panel-artwork"><img src="TheRotPoster.png" alt="Short Films"></div>
-            <div class="panel-header">
-                <div class="panel-num">02 // Original Shorts</div>
-                <div class="panel-title">Short<br>Films</div>
-            </div>
-            <div class="panel-footer">
-                <div class="panel-desc">Vault horror shorts, creature features &amp; original micro-thrillers.</div>
-                <div class="panel-cta"><span class="panel-cta-line"></span> Watch Shorts</div>
-            </div>
-        </a>
-        <a href="/narrative-fiction" class="vault-panel">
-            <div class="panel-artwork"><img src="ParallelPoster.png" alt="Novels"></div>
-            <div class="panel-header">
-                <div class="panel-num">03 // Original Fiction</div>
-                <div class="panel-title">Novels</div>
-            </div>
-            <div class="panel-footer">
-                <div class="panel-desc">Original books, sci-fi thrillers, middle-grade fantasy &amp; deep lore.</div>
-                <div class="panel-cta"><span class="panel-cta-line"></span> Read Novels</div>
-            </div>
-        </a>
-        <a href="/audio-dramas" class="vault-panel">
-            <div class="panel-artwork"><img src="CulburnPoster.png" alt="Culburn - Audio Drama"></div>
-            <div class="panel-header">
-                <div class="panel-num">04 // Audio Productions</div>
-                <div class="panel-title">Audio<br>Dramas</div>
-            </div>
-            <div class="panel-footer">
-                <div class="panel-desc">Immersive horror podcasts, soundscapes &amp; investigative series.</div>
-                <div class="panel-cta"><span class="panel-cta-line"></span> Listen Audio</div>
-            </div>
-        </a>
-    </div>
 
-    <!-- 05 // Latest Shorts Section (The Brute, Date Night, Mimic, Rustle) -->
-    <section class="new-films-section" id="new-films">
-        <div class="new-films-header">
-            <div class="new-films-heading">
-                <span class="new-films-num">05</span>
-                <h2 class="new-films-title">Latest <em>Shorts</em></h2>
-            </div>
-            <a href="/films?filter=short" class="new-films-all">All 15 Shorts &rarr;</a>
-        </div>
-        <div class="new-films-grid">
-            <a href="/coming-soon/?item=film-project-10" class="new-film-card">
-                <div class="new-film-img">
-                    <div class="poster-blur" style="background-image: url('TheBrutePoster.jpg?v=20261031b');"></div>
-                    <img src="TheBrutePoster.jpg?v=20261031b" alt="The Brute" class="poster-main" loading="lazy">
-                </div>
-                <div class="new-film-body">
-                    <div class="new-film-tag">Slasher / Horror</div>
-                    <div class="new-film-title">The Brute</div>
-                    <div class="new-film-meta">Short Film &nbsp;&bull;&nbsp; Original Production</div>
-                </div>
-            </a>
-            <a href="/coming-soon/?item=film-project-09" class="new-film-card">
-                <div class="new-film-img">
-                    <div class="poster-blur" style="background-image: url('DateNightPoster.jpg?v=20261031b');"></div>
-                    <img src="DateNightPoster.jpg?v=20261031b" alt="Date Night" class="poster-main" loading="lazy">
-                </div>
-                <div class="new-film-body">
-                    <div class="new-film-tag">Horror / Comedy</div>
-                    <div class="new-film-title">Date Night</div>
-                    <div class="new-film-meta">Short Film &nbsp;&bull;&nbsp; Original Production</div>
-                </div>
-            </a>
-            <a href="/coming-soon/?item=film-project-08" class="new-film-card">
-                <div class="new-film-img">
-                    <div class="poster-blur" style="background-image: url('TheMimicPoster.jpg?v=20261031b');"></div>
-                    <img src="TheMimicPoster.jpg?v=20261031b" alt="The Mimic" class="poster-main" loading="lazy">
-                </div>
-                <div class="new-film-body">
-                    <div class="new-film-tag">Supernatural / Creature Horror</div>
-                    <div class="new-film-title">The Mimic</div>
-                    <div class="new-film-meta">Short Film &nbsp;&bull;&nbsp; Original Production</div>
-                </div>
-            </a>
-            <a href="/coming-soon/?item=film-project-07" class="new-film-card">
-                <div class="new-film-img">
-                    <div class="poster-blur" style="background-image: url('TheRustlePoster.jpg?v=20261031b');"></div>
-                    <img src="TheRustlePoster.jpg?v=20261031b" alt="The Rustle" class="poster-main" loading="lazy">
-                </div>
-                <div class="new-film-body">
-                    <div class="new-film-tag">Supernatural Horror / Suspense</div>
-                    <div class="new-film-title">The Rustle</div>
-                    <div class="new-film-meta">Short Film &nbsp;&bull;&nbsp; Original Production</div>
-                </div>
-            </a>
-        </div>
-    </section>
+            <div class="cards-grid">
+                <a href="/coming-soon/?item=film-short-cornfield-brute" class="archive-card">
+                    <div class="archive-card-media">
+                        <div class="poster-blur" style="background-image: url('/TheBrutePoster.jpg?v=20261031b');"></div>
+                        <img src="/TheBrutePoster.jpg?v=20261031b" alt="The Brute" class="poster-main" loading="lazy">
+                    </div>
+                    <div class="archive-card-body">
+                        <div class="archive-card-tag">Slasher / Horror</div>
+                        <div class="archive-card-title">The Brute</div>
+                        <div class="archive-card-meta">Immortal Vault &times; KnightHawk</div>
+                    </div>
+                </a>
 
-    <!-- 06 // Blog / Dispatch — pulls from Sanity -->
-    <section class="dispatch-section">
-        <div class="dispatch-header">
-            <div class="dispatch-heading">
-                <span class="dispatch-num">06</span>
-                <h2 class="dispatch-title">Creature <em>Feature Lab</em></h2>
-            </div>
-            <a href="/dispatch" class="dispatch-all">View All Dispatches &rarr;</a>
-        </div>
-        <div class="dispatch-grid" id="dispatch-grid">
-            <!-- filled by Sanity script below -->
-            <div class="dispatch-card">
-                <div class="dispatch-card-date">Loading…</div>
-                <div class="dispatch-card-title">Fetching latest posts</div>
-                <div class="dispatch-card-excerpt">Stand by.</div>
+                <a href="/coming-soon/?item=film-project-09" class="archive-card">
+                    <div class="archive-card-media">
+                        <div class="poster-blur" style="background-image: url('/DateNightPoster.jpg?v=20261031b');"></div>
+                        <img src="/DateNightPoster.jpg?v=20261031b" alt="Date Night" class="poster-main" loading="lazy">
+                    </div>
+                    <div class="archive-card-body">
+                        <div class="archive-card-tag">Horror / Dark Comedy</div>
+                        <div class="archive-card-title">Date Night</div>
+                        <div class="archive-card-meta">Immortal Vault &times; KnightHawk</div>
+                    </div>
+                </a>
+
+                <a href="/coming-soon/?item=film-project-08" class="archive-card">
+                    <div class="archive-card-media">
+                        <div class="poster-blur" style="background-image: url('/TheMimicPoster.jpg?v=20261031b');"></div>
+                        <img src="/TheMimicPoster.jpg?v=20261031b" alt="The Mimic" class="poster-main" loading="lazy">
+                    </div>
+                    <div class="archive-card-body">
+                        <div class="archive-card-tag">Supernatural Horror</div>
+                        <div class="archive-card-title">The Mimic</div>
+                        <div class="archive-card-meta">Immortal Vault &times; KnightHawk</div>
+                    </div>
+                </a>
+
+                <a href="/coming-soon/?item=film-project-07" class="archive-card">
+                    <div class="archive-card-media">
+                        <div class="poster-blur" style="background-image: url('/TheRustlePoster.jpg?v=20261031b');"></div>
+                        <img src="/TheRustlePoster.jpg?v=20261031b" alt="The Rustle" class="poster-main" loading="lazy">
+                    </div>
+                    <div class="archive-card-body">
+                        <div class="archive-card-tag">Horror / Suspense</div>
+                        <div class="archive-card-title">The Rustle</div>
+                        <div class="archive-card-meta">Immortal Vault &times; KnightHawk</div>
+                    </div>
+                </a>
             </div>
         </div>
     </section>
 
-    <!-- Contact -->
-    <section class="contact-section">
-        <p class="contact-label">// Open the Door</p>
+    <!-- 03 // Production Disciplines -->
+    <section class="section-block">
+        <div class="wrap">
+            <div class="section-header">
+                <div class="section-heading-group">
+                    <span class="eyebrow">03 // Disciplines</span>
+                    <h2 class="section-title">What We <em>Build</em></h2>
+                </div>
+                <a href="/contact" class="btn">Co-Produce With Us &rarr;</a>
+            </div>
+
+            <div class="pillars-grid">
+                <div class="pillar-card">
+                    <div class="pillar-num">01 // FILM</div>
+                    <h3 class="pillar-title">Narrative Cinema</h3>
+                    <p class="pillar-desc">Short films and feature screenplays rooted in practical horror, psychological tension, and character-driven genre storytelling.</p>
+                </div>
+                <div class="pillar-card">
+                    <div class="pillar-num">02 // NON-FICTION</div>
+                    <h3 class="pillar-title">Documentary</h3>
+                    <p class="pillar-desc">Partner-driven documentary features and subculture portraits, including our indie wrestling co-production with Steinmetz Pictures.</p>
+                </div>
+                <div class="pillar-card">
+                    <div class="pillar-num">03 // AUDIO</div>
+                    <h3 class="pillar-title">Podcasts &amp; Drama</h3>
+                    <p class="pillar-desc">True crime investigations and serialized horror fiction engineered for immersive listening, from Culburn to non-fiction series.</p>
+                </div>
+                <div class="pillar-card">
+                    <div class="pillar-num">04 // PRINT</div>
+                    <h3 class="pillar-title">Original Fiction</h3>
+                    <p class="pillar-desc">Novels, short stories, and expanded universe lore archived in the Vault across sci-fi, dark fantasy, and middle-grade horror.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 04 // Dispatches (Sanity CMS) -->
+    <section class="section-block">
+        <div class="wrap">
+            <div class="section-header">
+                <div class="section-heading-group">
+                    <span class="eyebrow">04 // Studio Journal</span>
+                    <h2 class="section-title">Creature <em>Feature Lab</em></h2>
+                </div>
+                <a href="/dispatch" class="btn">All Dispatches &rarr;</a>
+            </div>
+
+            <div class="dispatch-grid" id="dispatch-grid">
+                <div class="dispatch-card">
+                    <div class="dispatch-card-date">Loading…</div>
+                    <div class="dispatch-card-title">Fetching Latest Dispatches</div>
+                    <div class="dispatch-card-excerpt">Connecting to the Creature Feature Lab archive.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section class="contact-band">
+        <p class="eyebrow">// Production &amp; Rights Inquiries</p>
         <h2 class="contact-headline">Step <em>Inside</em></h2>
-        <p class="contact-sub">Collaborations, rights inquiries, or a conversation about original horror productions.</p>
-        <a href="mailto:inquiries@theimmortalvault.com" class="contact-email">inquiries@theimmortalvault.com</a>
-        <br>
-        <a href="/contact" class="contact-btn">Get In Touch</a>
+        <p class="contact-sub">Co-productions, collaborations, press, or rights inquiries across film, documentary, audio, and print.</p>
+        <a href="mailto:inquiries@theimmortalvault.com" class="contact-email-link">inquiries@theimmortalvault.com</a>
+        <div>
+            <a href="/contact" class="btn btn-primary">Open Transmission Form &rarr;</a>
+        </div>
     </section>
 
-    <!-- Footer -->
-    <footer>
+    <footer class="site-footer">
         <div class="footer-logo">THE <span>IMMORTAL</span> VAULT</div>
         <div class="footer-social" aria-label="Social media">
             <a class="social-icon" href="https://www.facebook.com/theimmortalvault/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
@@ -1069,99 +419,16 @@
             <a class="social-icon" href="https://www.youtube.com/@TheImmortalVault" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
         </div>
         <div class="footer-right">
-            <div class="footer-email">inquiries@theimmortalvault.com</div>
+            <a href="mailto:inquiries@theimmortalvault.com" class="footer-email">inquiries@theimmortalvault.com</a>
             <a class="footer-link" href="/privacy-policy">Privacy Policy</a>
             <div class="footer-copy">&copy; 2026 — All Works Reserved</div>
         </div>
     </footer>
 
-    <!-- Interactive Scripts -->
-    <script>
-        // Nav hamburger
-        const btn = document.getElementById('hamburger');
-        const menu = document.getElementById('mobile-menu');
-        btn.addEventListener('click', () => { btn.classList.toggle('open'); menu.classList.toggle('open'); });
-        menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { btn.classList.remove('open'); menu.classList.remove('open'); }));
-
-        // Entrance animation for cards
-        document.querySelectorAll('.new-film-card').forEach((c, i) => {
-            c.style.opacity = '0';
-            c.style.transform = 'translateY(16px)';
-            c.style.transition = `opacity 0.6s ease ${i * 0.1}s, transform 0.6s ease ${i * 0.1}s, border-color 0.3s ease`;
-            const obs = new IntersectionObserver(entries => {
-                if (entries[0].isIntersecting) {
-                    c.style.opacity = '1';
-                    c.style.transform = 'translateY(0)';
-                    obs.disconnect();
-                }
-            });
-            obs.observe(c);
-        });
-    </script>
-
-    <!-- Sanity blog posts for homepage dispatch section -->
     <script type="module">
-        const PROJECT_ID = 'xeqvf5vl';
-        const DATASET    = 'production';
-        const API_VER    = '2023-10-01';
-
-        const query = encodeURIComponent(
-            `*[_type == "post"] | order(publishedAt desc)[0...3] {
-                title,
-                slug,
-                publishedAt,
-                mainImage,
-                "authorName": author->name,
-                "categories": categories[]->title,
-                "excerpt": pt::text(body)
-            }`
-        );
-
-        const url = `https://${PROJECT_ID}.api.sanity.io/v${API_VER}/data/query/${DATASET}?query=${query}`;
-
-        try {
-            const res  = await fetch(url);
-            const data = await res.json();
-            const posts = data.result || [];
-
-            if (!posts.length) {
-                console.warn('Sanity returned 0 posts');
-                return;
-            }
-
-            const grid = document.getElementById('dispatch-grid');
-            grid.innerHTML = posts.map(p => {
-                const date = p.publishedAt
-                    ? new Date(p.publishedAt).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })
-                    : '';
-                const title   = p.title || 'Untitled';
-                const slug    = p.slug ? p.slug.current : '#';
-                const excerpt = p.excerpt
-                    ? p.excerpt.slice(0, 140) + '…'
-                    : 'Read the latest dispatch from Creature Feature Lab.';
-
-                return `
-                    <a href="/dispatch-post?slug=${slug}" class="dispatch-card">
-                        <div class="dispatch-card-date">${date}</div>
-                        <div class="dispatch-card-title">${title}</div>
-                        <div class="dispatch-card-excerpt">${excerpt}</div>
-                        <div class="dispatch-card-read">Read Dispatch &rarr;</div>
-                    </a>
-                `;
-            }).join('');
-
-        } catch(err) {
-            console.error('Sanity fetch failed:', err);
-            const grid = document.getElementById('dispatch-grid');
-            if (grid) {
-                grid.innerHTML = `
-                    <div class="dispatch-card">
-                        <div class="dispatch-card-title">Latest Dispatches</div>
-                        <div class="dispatch-card-excerpt">Visit the Creature Feature Lab to read recent creator dispatches and updates.</div>
-                        <a href="/dispatch" class="dispatch-card-read">Go to Dispatches &rarr;</a>
-                    </div>`;
-            }
-        }
+        import { initNavigation, loadLatestDispatches } from '/assets/site.js';
+        initNavigation();
+        loadLatestDispatches('dispatch-grid', 3);
     </script>
 </body>
 </html>

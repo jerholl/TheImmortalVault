@@ -1,4 +1,6 @@
 /index.html /
+/slate.html /slate
+/archive.html /archive
 /films.html /films
 /audio-dramas.html /audio-dramas
 /narrative-fiction.html /narrative-fiction
@@ -10,6 +12,8 @@
 /written-work.html /work
 
 / /index.html 200
+/slate /slate.html 200
+/archive /archive.html 200
 /films /films.html 200
 /audio-dramas /audio-dramas.html 200
 /narrative-fiction /narrative-fiction.html 200

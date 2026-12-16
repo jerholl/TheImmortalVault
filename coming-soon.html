@@ -12,7 +12,7 @@
         gtag('config', 'G-1MSCZ5M4Z4');
     </script>
     <meta name="description" id="meta-desc" content="Archived motion picture and literary productions from The Immortal Vault.">
-    <meta name="theme-color" content="#040404">
+    <meta name="theme-color" content="#050807">
     <link rel="canonical" href="https://theimmortalvault.com/coming-soon">
     <meta property="og:site_name" content="The Immortal Vault">
     <meta property="og:type" content="video.movie">
@@ -32,9 +32,9 @@
             --dark: #0a0a0a;
             --surface: #101010;
             --border: #1c1c1c;
-            --red: #8b0000;
-            --red2: #d32626;
-            --red-glow: rgba(211, 38, 38, 0.35);
+            --red: #064e3b;
+            --red2: #10b981;
+            --red-glow: rgba(16, 185, 129, 0.35);
             --text: #e2ddd5;
             --muted: #6b6660;
             --mono: "Share Tech Mono", monospace;
@@ -176,8 +176,8 @@
             letter-spacing: 2px;
             text-transform: uppercase;
             color: var(--red2);
-            border: 1px solid rgba(211, 38, 38, 0.4);
-            background: rgba(211, 38, 38, 0.08);
+            border: 1px solid rgba(16, 185, 129, 0.4);
+            background: rgba(16, 185, 129, 0.08);
             padding: 5px 12px;
         }
 
@@ -292,8 +292,8 @@
         }
         .meta-pill.highlight {
             color: #fff;
-            border-color: rgba(211, 38, 38, 0.5);
-            background: rgba(211, 38, 38, 0.12);
+            border-color: rgba(16, 185, 129, 0.5);
+            background: rgba(16, 185, 129, 0.12);
         }
 
         .synopsis-block {
@@ -382,7 +382,7 @@
         }
         .btn-primary:hover {
             background: #b21e1e;
-            box-shadow: 0 0 20px rgba(211, 38, 38, 0.45);
+            box-shadow: 0 0 20px rgba(16, 185, 129, 0.45);
         }
         .btn-ghost {
             background: transparent;
@@ -392,7 +392,7 @@
         .btn-ghost:hover {
             color: #fff;
             border-color: var(--red2);
-            background: rgba(211, 38, 38, 0.08);
+            background: rgba(16, 185, 129, 0.08);
         }
 
         /* ── Fallback Card ── */
@@ -459,7 +459,7 @@
             transition: all 0.2s;
         }
         .social-icon svg { width: 16px; height: 16px; fill: currentColor; }
-        .social-icon:hover { color: #fff; border-color: var(--red2); background: rgba(211, 38, 38, 0.15); }
+        .social-icon:hover { color: #fff; border-color: var(--red2); background: rgba(16, 185, 129, 0.15); }
         .footer-right {
             display: flex;
             gap: 18px;
@@ -501,10 +501,9 @@
         <a href="/" class="nav-logo">THE IMMORTAL VAULT</a>
         <ul class="nav-links">
             <li><a href="/">Home</a></li>
-            <li><a href="/films">Films</a></li>
-            <li><a href="/films?filter=short">Short Films</a></li>
-            <li><a href="/narrative-fiction">Novels</a></li>
-            <li><a href="/audio-dramas">Audio Dramas</a></li>
+            <li><a href="/slate">Active Slate</a></li>
+            <li><a href="/archive" class="active">Archive</a></li>
+            <li><a href="/dispatch">Dispatches</a></li>
             <li><a href="/about">About</a></li>
             <li><a href="/contact">Contact</a></li>
         </ul>
@@ -514,10 +513,9 @@
     </nav>
     <div class="mobile-menu" id="mobile-menu">
         <a href="/">Home</a>
-        <a href="/films">Films</a>
-        <a href="/films?filter=short">Short Films</a>
-        <a href="/narrative-fiction">Novels</a>
-        <a href="/audio-dramas">Audio Dramas</a>
+        <a href="/slate">Active Slate</a>
+        <a href="/archive">Archive</a>
+        <a href="/dispatch">Dispatches</a>
         <a href="/about">About</a>
         <a href="/contact">Contact</a>
     </div>
@@ -526,7 +524,7 @@
     <div class="page-bar">
         <div class="page-breadcrumb">
             <a href="/">The Vault</a> &nbsp;/&nbsp;
-            <a href="/films" id="crumb-category">Motion Pictures</a> &nbsp;/&nbsp;
+            <a href="/archive" id="crumb-category">Archive</a> &nbsp;/&nbsp;
             <span id="crumb-title">Project Details</span>
         </div>
         <div class="page-status-pill" id="status-pill">Archive Record</div>
@@ -1248,8 +1246,14 @@
 
             // Back button
             const btnBack = document.getElementById('btn-back');
-            btnBack.href = project.backLink || '/films';
-            btnBack.textContent = project.backText || '← Back to Films';
+            const backMap = {
+                '/films?filter=released-shorts': '/archive?tab=released-shorts',
+                '/films?filter=coming-soon-shorts': '/archive?tab=upcoming-shorts',
+                '/films?filter=feature': '/archive?tab=features',
+                '/narrative-fiction': '/archive?tab=fiction'
+            };
+            btnBack.href = backMap[project.backLink] || project.backLink || '/archive';
+            btnBack.textContent = project.backText || '← Back to Archive';
 
         } else {
             projContainer.style.display = 'none';

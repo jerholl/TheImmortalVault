@@ -14,68 +14,66 @@
     <meta name="description" content="Privacy policy for The Immortal Vault website and contact forms.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://theimmortalvault.com/privacy-policy">
-    <meta name="theme-color" content="#060606">
-    <meta property="og:site_name" content="The Immortal Vault">
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Privacy Policy — The Immortal Vault">
-    <meta property="og:description" content="How The Immortal Vault handles analytics and contact form data.">
-    <meta property="og:url" content="https://theimmortalvault.com/privacy-policy">
-    <meta property="og:image" content="https://theimmortalvault.com/lee.jpg">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Privacy Policy — The Immortal Vault">
-    <meta name="twitter:description" content="Privacy details for The Immortal Vault.">
-    <meta name="twitter:image" content="https://theimmortalvault.com/lee.jpg">
-    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <meta name="theme-color" content="#050807">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Share+Tech+Mono&family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/styles.css">
     <style>
-        :root {
-            --black:#060606; --dark:#0c0c0c; --surface:#111;
-            --border:#1c1c1c; --red:#8b0000; --red2:#a31515;
-            --text:#d8d4ce; --muted:#4a4a4a;
-            --mono:'Share Tech Mono',monospace; --serif:'DM Serif Display',serif; --sans:'Inter',sans-serif;
+        .policy-main {
+            max-width: 860px;
+            margin: 0 auto;
+            padding: clamp(48px, 6vw, 80px) var(--pad-x);
+            position: relative;
+            z-index: 1;
         }
-        *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
-        body{background:var(--black);color:var(--text);font-family:var(--sans);line-height:1.8;overflow-x:hidden;}
-        nav{position:sticky;top:0;z-index:1000;height:64px;padding:0 60px;display:flex;align-items:center;justify-content:space-between;background:var(--black);border-bottom:1px solid var(--border);}
-        .nav-logo{font-family:var(--mono);font-size:0.85rem;letter-spacing:4px;text-transform:uppercase;text-decoration:none;color:var(--text);}
-        .nav-logo::after{content:"_";color:var(--red2);animation:blink 1.2s step-end infinite;}
-        @keyframes blink{0%,100%{opacity:1}50%{opacity:0}}
-        .back-link{color:var(--muted);text-decoration:none;font-family:var(--mono);font-size:0.55rem;letter-spacing:3px;text-transform:uppercase;}
-        .back-link:hover{color:var(--red2);}
-        main{max-width:920px;margin:0 auto;padding:70px 28px 90px;}
-        .eyebrow{font-family:var(--mono);font-size:0.58rem;letter-spacing:4px;text-transform:uppercase;color:var(--red2);margin-bottom:16px;}
-        h1{font-family:var(--serif);font-size:clamp(2rem,4vw,3.2rem);line-height:1.1;margin-bottom:24px;}
-        h2{font-family:var(--serif);font-size:1.35rem;margin:30px 0 10px;}
-        p,li{color:#9a9a9a;font-size:0.92rem;}
-        ul{padding-left:20px;}
-        .last-updated{font-family:var(--mono);font-size:0.52rem;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-bottom:22px;}
-        footer{padding:28px 60px;display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--border);}
-        .footer-logo{font-family:var(--mono);font-size:0.7rem;letter-spacing:4px;color:var(--muted);text-transform:uppercase;}
-        .footer-logo span{color:var(--red);}
-        .footer-copy{font-family:var(--mono);font-size:0.55rem;letter-spacing:2px;color:var(--muted);}
-        .footer-social{display:flex;align-items:center;gap:8px;}
-        .social-icon{width:40px;height:40px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--red2);background:rgba(163,21,21,0.2);color:#f3eee8;text-decoration:none;transition:all 0.2s;}
-.social-icon svg{width:18px;height:18px;fill:currentColor;}
-        .social-icon:hover{color:#fff;border-color:#d32626;background:rgba(163,21,21,0.45);transform:translateY(-1px);}
-        .footer-right{display:flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:flex-end;}
-        .footer-email{font-family:var(--mono);font-size:0.52rem;letter-spacing:2px;color:var(--muted);text-transform:uppercase;}
-        .footer-link{font-family:var(--mono);font-size:0.52rem;letter-spacing:2px;color:var(--muted);text-transform:uppercase;text-decoration:none;border-bottom:1px solid transparent;transition:all 0.2s;}
-        .footer-link:hover{color:#fff;border-color:var(--red2);}
-        @media(max-width:900px){
-            nav{padding:0 24px;}
-            footer{flex-direction:column;gap:10px;text-align:center;padding:28px 24px;}
-            .footer-right{justify-content:center;}
+        .policy-main h1 {
+            font-family: var(--display);
+            font-size: clamp(2.6rem, 5vw, 4rem);
+            color: #fff;
+            margin: 12px 0 10px;
         }
+        .policy-main h2 {
+            font-family: var(--display);
+            font-size: 1.7rem;
+            color: #fff;
+            margin: 30px 0 8px;
+            letter-spacing: 0.8px;
+        }
+        .policy-main p, .policy-main li {
+            color: var(--text-soft);
+            font-size: 0.95rem;
+            line-height: 1.8;
+        }
+        .policy-main ul { padding-left: 20px; }
     </style>
 </head>
 <body>
-    <nav>
+    <nav class="site-nav">
         <a href="/" class="nav-logo">THE IMMORTAL VAULT</a>
-        <a href="/" class="back-link">Back to Home</a>
+        <ul class="nav-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="/slate">Active Slate</a></li>
+            <li><a href="/archive">Archive</a></li>
+            <li><a href="/dispatch">Dispatches</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/contact" class="nav-cta">Contact</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="Toggle Menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
     </nav>
-    <main>
+    <div class="mobile-menu" id="mobile-menu">
+        <a href="/">Home</a>
+        <a href="/slate">Active Slate</a>
+        <a href="/archive">Archive</a>
+        <a href="/dispatch">Dispatches</a>
+        <a href="/about">About</a>
+        <a href="/contact">Contact</a>
+    </div>
+
+    <main class="policy-main">
         <p class="eyebrow">// Policy</p>
         <h1>Privacy Policy</h1>
-        <p class="last-updated">Last updated: March 1, 2026</p>
+        <p class="eyebrow" style="color: var(--muted); margin-bottom: 24px;">Last updated: December 16, 2026</p>
         <p>This policy explains what data is collected when you use The Immortal Vault website and how it is used.</p>
 
         <h2>Information You Provide</h2>
@@ -98,9 +96,10 @@
         <p>You can limit analytics tracking by using browser privacy settings, extensions, or blocking scripts.</p>
 
         <h2>Contact</h2>
-        <p>For privacy-related questions, email: inquiries@theimmortalvault.com</p>
+        <p>For privacy-related questions, email: <a href="mailto:inquiries@theimmortalvault.com" style="color: var(--red-hi);">inquiries@theimmortalvault.com</a></p>
     </main>
-    <footer>
+
+    <footer class="site-footer">
         <div class="footer-logo">THE <span>IMMORTAL</span> VAULT</div>
         <div class="footer-social" aria-label="Social media">
             <a class="social-icon" href="https://www.facebook.com/theimmortalvault/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
@@ -109,10 +108,15 @@
             <a class="social-icon" href="https://www.youtube.com/@TheImmortalVault" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
         </div>
         <div class="footer-right">
-            <div class="footer-email">inquiries@theimmortalvault.com</div>
+            <a href="mailto:inquiries@theimmortalvault.com" class="footer-email">inquiries@theimmortalvault.com</a>
             <a class="footer-link" href="/privacy-policy">Privacy Policy</a>
             <div class="footer-copy">&copy; 2026 — All Works Reserved</div>
         </div>
     </footer>
+
+    <script type="module">
+        import { initNavigation } from '/assets/site.js';
+        initNavigation();
+    </script>
 </body>
 </html>
