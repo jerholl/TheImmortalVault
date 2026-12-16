@@ -882,6 +882,14 @@ a { color: inherit; }
     gap: 20px;
 }
 
+.pillars-grid.cols-3 {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.pillars-grid.cols-2 {
+    grid-template-columns: repeat(2, 1fr);
+}
+
 .pillar-card {
     background: var(--bg-elevated);
     border: 1px solid var(--border);
@@ -923,6 +931,11 @@ a { color: inherit; }
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 22px;
+}
+
+.cards-grid.cols-2 {
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 680px;
 }
 
 .archive-card {
@@ -1460,8 +1473,11 @@ a { color: inherit; }
     .dossier-visual { min-height: 240px; border-right: none; border-bottom: 1px solid var(--border); }
     .dossier-visual img { max-height: 360px; }
     .dossier-specs { grid-template-columns: 1fr; }
-    .cards-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
-    .pillars-grid { grid-template-columns: 1fr; }
+    .cards-grid,
+    .cards-grid.cols-2 { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    .pillars-grid,
+    .pillars-grid.cols-3,
+    .pillars-grid.cols-2 { grid-template-columns: 1fr; }
     .site-footer { flex-direction: column; text-align: center; }
     .footer-right { justify-content: center; }
 }
@@ -1473,5 +1489,6 @@ a { color: inherit; }
         gap: 8px;
     }
     .hero-slate-list .hs-arrow { display: none; }
-    .cards-grid { grid-template-columns: 1fr; }
+    .cards-grid,
+    .cards-grid.cols-2 { grid-template-columns: 1fr; }
 }

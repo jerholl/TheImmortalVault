@@ -10,6 +10,9 @@
 /dispatch-post.html /dispatch-post
 /coming-soon.html /coming-soon
 /written-work.html /work
+/crime-queen.html /crime-queen
+/monthly-shorts.html /monthly-shorts
+/culburn.html /culburn
 
 / /index.html 200
 /slate /slate.html 200
@@ -23,3 +26,6 @@
 /dispatch-post /dispatch-post.html 200
 /coming-soon /coming-soon.html 200
 /work /written-work.html 200
+/crime-queen /crime-queen.html 200
+/monthly-shorts /monthly-shorts.html 200
+/culburn /culburn.html 200
