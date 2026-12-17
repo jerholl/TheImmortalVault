@@ -1218,6 +1218,10 @@ a { color: inherit; }
     transform: translateY(-3px);
 }
 
+.dispatch-card.dispatch-placeholder {
+    grid-column: 1 / -1;
+}
+
 .dispatch-card-date {
     font-family: var(--mono);
     font-size: 0.56rem;

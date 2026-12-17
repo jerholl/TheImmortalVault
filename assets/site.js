@@ -30,7 +30,7 @@ export async function loadLatestDispatches(containerId, limit = 3) {
     const API_VER = '2023-10-01';
 
     const query = encodeURIComponent(
-        `*[_type == "post"] | order(publishedAt desc)[0...${limit}] {
+        `*[_type == "post" && publishedAt >= "2026-04-01"] | order(publishedAt desc)[0...${limit}] {
             title,
             slug,
             publishedAt,
@@ -40,19 +40,28 @@ export async function loadLatestDispatches(containerId, limit = 3) {
 
     const url = `https://${PROJECT_ID}.api.sanity.io/v${API_VER}/data/query/${DATASET}?query=${query}`;
 
+    const renderPlaceholder = () => {
+        grid.innerHTML = `
+            <a href="/dispatch" class="dispatch-card dispatch-placeholder">
+                <div class="dispatch-card-date">Creature Feature Lab</div>
+                <div class="dispatch-card-title">New posts coming soon.</div>
+                <div class="dispatch-card-excerpt">Production notes, film updates, and behind-the-scenes stories will appear here as new entries are published.</div>
+                <div class="dispatch-card-read">All News &rarr;</div>
+            </a>`;
+    };
+
     try {
         const res = await fetch(url);
         const data = await res.json();
-        const posts = data.result || [];
+        const posts = (data.result || []).filter((p) => {
+            const t = (p.title || '').trim().toLowerCase();
+            return t !== 'stopping by for a quick write'
+                && t !== 'shooting short films'
+                && t !== 'horror horror horror';
+        });
 
         if (!posts.length) {
-            grid.innerHTML = `
-                <a href="/dispatch" class="dispatch-card">
-                    <div class="dispatch-card-date">Creature Feature Lab</div>
-                    <div class="dispatch-card-title">Studio News</div>
-                    <div class="dispatch-card-excerpt">Notes from development, film sets, and upcoming releases.</div>
-                    <div class="dispatch-card-read">Browse News &rarr;</div>
-                </a>`;
+            renderPlaceholder();
             return;
         }
 
@@ -76,13 +85,7 @@ export async function loadLatestDispatches(containerId, limit = 3) {
         }).join('');
     } catch (err) {
         console.error('Sanity fetch failed:', err);
-        grid.innerHTML = `
-            <a href="/dispatch" class="dispatch-card">
-                <div class="dispatch-card-date">Studio News</div>
-                <div class="dispatch-card-title">Creature Feature Lab</div>
-                <div class="dispatch-card-excerpt">Visit our news page to read recent studio updates and development notes.</div>
-                <div class="dispatch-card-read">Go to News &rarr;</div>
-            </a>`;
+        renderPlaceholder();
     }
 }
 
