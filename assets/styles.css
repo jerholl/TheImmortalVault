@@ -167,30 +167,40 @@ a { color: inherit; }
 .hamburger {
     display: none;
     flex-direction: column;
+    align-items: center;
+    justify-content: center;
     gap: 5px;
-    background: none;
-    border: none;
+    width: 44px;
+    height: 44px;
+    background: rgba(17, 20, 18, 0.92);
+    border: 1px solid var(--border-hi);
     cursor: pointer;
-    padding: 6px;
+    padding: 8px;
     flex-shrink: 0;
     z-index: 1002;
+    transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.hamburger:hover {
+    border-color: var(--emerald-hi);
+    background: rgba(39, 90, 68, 0.24);
 }
 
 .hamburger span {
     display: block;
     width: 22px;
-    height: 1.5px;
+    height: 2px;
     background: var(--text);
     transition: all 0.3s ease;
 }
 
 .hamburger.open span:nth-child(1) {
-    transform: translateY(6.5px) rotate(45deg);
+    transform: translateY(7px) rotate(45deg);
     background: var(--red-hi);
 }
 .hamburger.open span:nth-child(2) { opacity: 0; }
 .hamburger.open span:nth-child(3) {
-    transform: translateY(-6.5px) rotate(-45deg);
+    transform: translateY(-7px) rotate(-45deg);
     background: var(--red-hi);
 }
 
@@ -203,7 +213,7 @@ a { color: inherit; }
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 28px;
+    gap: 24px;
     opacity: 0;
     pointer-events: none;
     transition: opacity 0.3s ease;
@@ -216,8 +226,9 @@ a { color: inherit; }
 
 .mobile-menu a {
     font-family: var(--display);
-    font-size: 2.2rem;
-    letter-spacing: 3px;
+    font-size: clamp(2.5rem, 9vw, 3.1rem);
+    letter-spacing: 3.5px;
+    padding: 6px 14px;
     text-transform: uppercase;
     text-decoration: none;
     color: var(--text-soft);
@@ -441,16 +452,17 @@ a { color: inherit; }
     margin-top: 24px;
 }
 
-#active-slate.section-block {
+#released-shorts.section-block {
     background: #111412;
     padding-top: clamp(24px, 3vw, 40px);
 }
 
-#active-slate .section-header {
+#released-shorts .section-header {
     margin-bottom: 28px;
 }
 
-#active-slate .wip-card {
+#released-shorts .archive-card,
+#released-shorts .archive-card-body {
     background: var(--surface);
 }
 
@@ -467,6 +479,7 @@ a { color: inherit; }
     display: flex;
     flex-direction: column;
     height: 100%;
+    min-width: 0;
     overflow: hidden;
     text-decoration: none;
     position: relative;
@@ -749,6 +762,19 @@ a { color: inherit; }
     font-size: 0.88rem;
     color: var(--text-soft);
     line-height: 1.6;
+    overflow-wrap: break-word;
+}
+
+.wip-latest {
+    font-family: var(--mono);
+    font-size: 0.62rem;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+    color: var(--emerald-soft);
+    border-left: 2px solid var(--emerald-hi);
+    padding-left: 10px;
+    line-height: 1.5;
+    overflow-wrap: break-word;
 }
 
 .wip-footer {
@@ -840,6 +866,7 @@ a { color: inherit; }
     display: flex;
     flex-direction: column;
     height: 100%;
+    min-width: 0;
     overflow: hidden;
     position: relative;
     transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
@@ -906,6 +933,7 @@ a { color: inherit; }
     display: flex;
     flex-direction: column;
     gap: 6px;
+    min-width: 0;
     background: var(--bg-elevated);
     border-top: 1px solid var(--border);
     flex: 1;
@@ -917,6 +945,7 @@ a { color: inherit; }
     letter-spacing: 2px;
     text-transform: uppercase;
     color: var(--red-hi);
+    overflow-wrap: break-word;
 }
 
 .archive-card-title {
@@ -925,6 +954,7 @@ a { color: inherit; }
     line-height: 1.05;
     letter-spacing: 0.6px;
     color: #fff;
+    overflow-wrap: break-word;
 }
 
 .archive-card-meta {
@@ -1345,13 +1375,14 @@ a { color: inherit; }
 /* ── Responsive ──────────────────────────────────────────────────────────── */
 @media (max-width: 1120px) {
     .wip-grid { grid-template-columns: 1fr; }
-    .cards-grid { grid-template-columns: repeat(3, 1fr); }
+    .cards-grid { grid-template-columns: repeat(2, 1fr); }
     .pillars-grid { grid-template-columns: repeat(2, 1fr); }
     .dispatch-grid { grid-template-columns: 1fr; }
     .dossier-card { grid-template-columns: 240px 1fr; }
 }
 
 @media (max-width: 820px) {
+    .nav-logo { font-size: 0.94rem; letter-spacing: 2.6px; }
     .nav-links { display: none; }
     .hamburger { display: flex; }
     .studio-hero {
@@ -1375,7 +1406,7 @@ a { color: inherit; }
     .footer-right { justify-content: center; }
 }
 
-@media (max-width: 520px) {
+@media (max-width: 560px) {
     .cards-grid,
     .cards-grid.cols-2 { grid-template-columns: 1fr; }
 }
