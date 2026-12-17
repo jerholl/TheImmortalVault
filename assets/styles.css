@@ -104,6 +104,16 @@ a { color: inherit; }
     gap: 2px;
 }
 
+.nav-logo-img {
+    width: 34px;
+    height: 34px;
+    border-radius: 3px;
+    object-fit: cover;
+    margin-right: 10px;
+    border: 1px solid rgba(95, 163, 130, 0.28);
+    flex-shrink: 0;
+}
+
 .nav-logo::after {
     content: "_";
     color: var(--red-hi);
@@ -1318,6 +1328,18 @@ a { color: inherit; }
     letter-spacing: 3.5px;
     color: var(--muted);
     text-transform: uppercase;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer-logo-img {
+    width: 28px;
+    height: 28px;
+    border-radius: 3px;
+    object-fit: cover;
+    border: 1px solid rgba(95, 163, 130, 0.25);
+    flex-shrink: 0;
 }
 
 .footer-logo span { color: var(--red-hi); }
@@ -1411,6 +1433,8 @@ a { color: inherit; }
 }
 
 @media (max-width: 560px) {
+    .nav-logo { font-size: 0.78rem; letter-spacing: 2px; }
+    .nav-logo-img { width: 28px; height: 28px; margin-right: 8px; }
     .cards-grid,
     .cards-grid.cols-2 { grid-template-columns: 1fr; }
 }
