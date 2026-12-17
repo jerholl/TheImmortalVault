@@ -49,9 +49,9 @@ export async function loadLatestDispatches(containerId, limit = 3) {
             grid.innerHTML = `
                 <a href="/dispatch" class="dispatch-card">
                     <div class="dispatch-card-date">Creature Feature Lab</div>
-                    <div class="dispatch-card-title">Production Dispatches</div>
+                    <div class="dispatch-card-title">Studio News</div>
                     <div class="dispatch-card-excerpt">Notes from development, film sets, and upcoming releases.</div>
-                    <div class="dispatch-card-read">Browse Dispatches &rarr;</div>
+                    <div class="dispatch-card-read">Browse News &rarr;</div>
                 </a>`;
             return;
         }
@@ -59,10 +59,10 @@ export async function loadLatestDispatches(containerId, limit = 3) {
         grid.innerHTML = posts.map((p) => {
             const date = p.publishedAt
                 ? new Date(p.publishedAt).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })
-                : 'Dispatch';
+                : 'News';
             const title = escapeHtml(p.title || 'Untitled');
             const slug = p.slug?.current ? encodeURIComponent(p.slug.current) : '';
-            const rawExcerpt = (p.excerpt || 'Read the latest dispatch from Creature Feature Lab.').trim();
+            const rawExcerpt = (p.excerpt || 'Read the latest news from Creature Feature Lab.').trim();
             const excerpt = escapeHtml(rawExcerpt.length > 140 ? rawExcerpt.slice(0, 140) + '…' : rawExcerpt);
 
             return `
@@ -70,7 +70,7 @@ export async function loadLatestDispatches(containerId, limit = 3) {
                     <div class="dispatch-card-date">${escapeHtml(date)}</div>
                     <div class="dispatch-card-title">${title}</div>
                     <div class="dispatch-card-excerpt">${excerpt}</div>
-                    <div class="dispatch-card-read">Read Dispatch &rarr;</div>
+                    <div class="dispatch-card-read">Read More &rarr;</div>
                 </a>
             `;
         }).join('');
@@ -78,10 +78,10 @@ export async function loadLatestDispatches(containerId, limit = 3) {
         console.error('Sanity fetch failed:', err);
         grid.innerHTML = `
             <a href="/dispatch" class="dispatch-card">
-                <div class="dispatch-card-date">Journal</div>
+                <div class="dispatch-card-date">Studio News</div>
                 <div class="dispatch-card-title">Creature Feature Lab</div>
-                <div class="dispatch-card-excerpt">Visit the Creature Feature Lab to read recent dispatches and development updates.</div>
-                <div class="dispatch-card-read">Go to Dispatches &rarr;</div>
+                <div class="dispatch-card-excerpt">Visit our news page to read recent studio updates and development notes.</div>
+                <div class="dispatch-card-read">Go to News &rarr;</div>
             </a>`;
     }
 }

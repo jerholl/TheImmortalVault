@@ -11,7 +11,7 @@
         gtag('js', new Date());
         gtag('config', 'G-1MSCZ5M4Z4');
     </script>
-    <meta name="description" content="Read Creature Feature Lab, The Immortal Vault journal featuring production notes, filmmaking dispatches, and development updates.">
+    <meta name="description" content="Read Creature Feature Lab, The Immortal Vault news featuring production notes, updates, and behind-the-scenes stories.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://theimmortalvault.com/dispatch">
     <link rel="alternate" type="application/rss+xml" title="Creature Feature Lab RSS" href="https://theimmortalvault.com/feed.xml">
@@ -19,11 +19,11 @@
     <meta property="og:site_name" content="The Immortal Vault">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Creature Feature Lab — The Immortal Vault">
-    <meta property="og:description" content="Production dispatches and updates from The Immortal Vault.">
+    <meta property="og:description" content="Production news and updates from The Immortal Vault.">
     <meta property="og:url" content="https://theimmortalvault.com/dispatch">
     <meta property="og:image" content="https://theimmortalvault.com/Story.png">
     <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Share+Tech+Mono&family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/assets/styles.css?v=20261216g">
+    <link rel="stylesheet" href="/assets/styles.css?v=20261216j">
     <style>
         .post-card-image {
             margin: -28px -24px 10px;
@@ -50,9 +50,9 @@
         <a href="/" class="nav-logo">THE IMMORTAL VAULT</a>
         <ul class="nav-links">
             <li><a href="/">Home</a></li>
-            <li><a href="/slate">Active Slate</a></li>
+            <li><a href="/slate">In Production</a></li>
             <li><a href="/archive">Archive</a></li>
-            <li><a href="/dispatch" class="active">Dispatches</a></li>
+            <li><a href="/dispatch" class="active">News</a></li>
             <li><a href="/about">About</a></li>
             <li><a href="/contact" class="nav-cta">Contact</a></li>
         </ul>
@@ -63,9 +63,9 @@
 
     <div class="mobile-menu" id="mobile-menu">
         <a href="/">Home</a>
-        <a href="/slate">Active Slate</a>
+        <a href="/slate">In Production</a>
         <a href="/archive">Archive</a>
-        <a href="/dispatch" class="active">Dispatches</a>
+        <a href="/dispatch" class="active">News</a>
         <a href="/about">About</a>
         <a href="/contact">Contact</a>
     </div>
@@ -74,9 +74,9 @@
         <div class="wrap">
             <div class="page-hero-row">
                 <div>
-                    <p class="eyebrow">// Studio Journal</p>
+                    <p class="eyebrow">Studio News</p>
                     <h1 class="page-title">Creature <em>Feature Lab</em></h1>
-                    <p class="page-lead">Production dispatches, development notes, and behind-the-scenes updates across film, audio, and print.</p>
+                    <p class="page-lead">Production news, development notes, and behind-the-scenes updates across film, audio, and print.</p>
                 </div>
                 <div class="page-meta-badge" id="status">Loading…</div>
             </div>
@@ -145,7 +145,7 @@
         function renderPosts(posts) {
             if (!posts.length) {
                 statusEl.textContent = '0 Posts';
-                postsEl.innerHTML = `<div class="dispatch-card"><div class="dispatch-card-title">No dispatches in this category yet.</div></div>`;
+                postsEl.innerHTML = `<div class="dispatch-card"><div class="dispatch-card-title">No posts in this category yet.</div></div>`;
                 return;
             }
             statusEl.textContent = `${posts.length} Post${posts.length === 1 ? '' : 's'}`;
@@ -159,7 +159,7 @@
                     <div class="dispatch-card-date">${dateLine}</div>
                     <h2 class="dispatch-card-title">${p.title || 'Untitled post'}</h2>
                     <p class="dispatch-card-excerpt">${(p.excerpt || '').substring(0, 160)}${p.excerpt && p.excerpt.length > 160 ? '…' : ''}</p>
-                    <div class="dispatch-card-read">Read Dispatch &rarr;</div>
+                    <div class="dispatch-card-read">Read More &rarr;</div>
                 </a>`;
             }).join('');
         }
